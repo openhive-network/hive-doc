@@ -2,7 +2,7 @@
 
 # Class: WorkerBeeError
 
-Defined in: [src/errors.ts:4](https://gitlab.syncad.com/hive/workerbee/-/blob/bc217d4103c521db7966585fc06621a710c6556e/src/errors.ts#L4)
+Defined in: [src/errors.ts:4](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/errors.ts#L4)
 
 **`Internal`**
 
@@ -16,7 +16,7 @@ Defined in: [src/errors.ts:4](https://gitlab.syncad.com/hive/workerbee/-/blob/bc
 
 > **new WorkerBeeError**(`message`, `originator?`): `WorkerBeeError`
 
-Defined in: [src/errors.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/bc217d4103c521db7966585fc06621a710c6556e/src/errors.ts#L5)
+Defined in: [src/errors.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/errors.ts#L5)
 
 #### Parameters
 

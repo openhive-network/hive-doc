@@ -2,7 +2,7 @@
 
 # Interface: IImpactedAccountProviderData\<TAccounts\>
 
-Defined in: [src/chain-observers/providers/impacted-account-provider.ts:13](https://gitlab.syncad.com/hive/workerbee/-/blob/bc217d4103c521db7966585fc06621a710c6556e/src/chain-observers/providers/impacted-account-provider.ts#L13)
+Defined in: [src/chain-observers/providers/impacted-account-provider.ts:13](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/impacted-account-provider.ts#L13)
 
 ## Type Parameters
 
@@ -16,4 +16,4 @@ Defined in: [src/chain-observers/providers/impacted-account-provider.ts:13](http
 
 > **impactedAccounts**: `Partial`\<[`TImpactedAccountProvided`](../type-aliases/TImpactedAccountProvided)\<`TAccounts`\>\>
 
-Defined in: [src/chain-observers/providers/impacted-account-provider.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/bc217d4103c521db7966585fc06621a710c6556e/src/chain-observers/providers/impacted-account-provider.ts#L14)
+Defined in: [src/chain-observers/providers/impacted-account-provider.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/impacted-account-provider.ts#L14)

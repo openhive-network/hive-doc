@@ -2,7 +2,7 @@
 
 # Interface: IAlarmAccountsData\<TAccounts\>
 
-Defined in: [src/chain-observers/providers/alarm-provider.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/bc217d4103c521db7966585fc06621a710c6556e/src/chain-observers/providers/alarm-provider.ts#L23)
+Defined in: [src/chain-observers/providers/alarm-provider.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/alarm-provider.ts#L23)
 
 ## Type Parameters
 
@@ -16,4 +16,4 @@ Defined in: [src/chain-observers/providers/alarm-provider.ts:23](https://gitlab.
 
 > **alarmsPerAccount**: `Partial`\<[`TAlarmAccounts`](../type-aliases/TAlarmAccounts)\<`TAccounts`\>\>
 
-Defined in: [src/chain-observers/providers/alarm-provider.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/bc217d4103c521db7966585fc06621a710c6556e/src/chain-observers/providers/alarm-provider.ts#L24)
+Defined in: [src/chain-observers/providers/alarm-provider.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/alarm-provider.ts#L24)
