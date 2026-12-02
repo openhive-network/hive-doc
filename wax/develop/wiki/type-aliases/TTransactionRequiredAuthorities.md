@@ -4,7 +4,7 @@
 
 > **TTransactionRequiredAuthorities** = `object`
 
-Defined in: [wasm/lib/detailed/transaction.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/transaction.ts#L29)
+Defined in: [wasm/lib/detailed/transaction.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/transaction.ts#L29)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [wasm/lib/detailed/transaction.ts:29](https://gitlab.syncad.com/hive
 
 > **active**: `Set`\<`string`\>
 
-Defined in: [wasm/lib/detailed/transaction.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/transaction.ts#L31)
+Defined in: [wasm/lib/detailed/transaction.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/transaction.ts#L31)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [wasm/lib/detailed/transaction.ts:31](https://gitlab.syncad.com/hive
 
 > **other**: [`authority`](../interfaces/authority)[]
 
-Defined in: [wasm/lib/detailed/transaction.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/transaction.ts#L33)
+Defined in: [wasm/lib/detailed/transaction.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/transaction.ts#L33)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [wasm/lib/detailed/transaction.ts:33](https://gitlab.syncad.com/hive
 
 > **owner**: `Set`\<`string`\>
 
-Defined in: [wasm/lib/detailed/transaction.ts:32](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/transaction.ts#L32)
+Defined in: [wasm/lib/detailed/transaction.ts:32](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/transaction.ts#L32)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [wasm/lib/detailed/transaction.ts:32](https://gitlab.syncad.com/hive
 
 > **posting**: `Set`\<`string`\>
 
-Defined in: [wasm/lib/detailed/transaction.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/transaction.ts#L30)
+Defined in: [wasm/lib/detailed/transaction.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/transaction.ts#L30)

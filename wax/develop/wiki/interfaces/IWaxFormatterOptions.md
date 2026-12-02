@@ -2,7 +2,7 @@
 
 # Interface: IWaxFormatterOptions
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/formatters/types.ts#L21)
+Defined in: [wasm/lib/detailed/formatters/types.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/formatters/types.ts#L21)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/formatters/types.ts:21](https://gitlab.syncad.com
 
 > **asset**: `object`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/formatters/types.ts#L22)
+Defined in: [wasm/lib/detailed/formatters/types.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/formatters/types.ts#L22)
 
 #### appendTokenName
 
@@ -66,7 +66,7 @@ undefined
 
 > **createDefaultFormatters**: `boolean`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:61](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/formatters/types.ts#L61)
+Defined in: [wasm/lib/detailed/formatters/types.ts:61](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/formatters/types.ts#L61)
 
 Initializes formatter class with default wax formatters
 
@@ -82,7 +82,7 @@ true
 
 > **transaction**: `object`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:48](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/formatters/types.ts#L48)
+Defined in: [wasm/lib/detailed/formatters/types.ts:48](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/formatters/types.ts#L48)
 
 #### displayAsId
 

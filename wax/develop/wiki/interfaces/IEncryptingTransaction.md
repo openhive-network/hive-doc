@@ -2,7 +2,7 @@
 
 # Interface: IEncryptingTransaction\<StopEncryptResult\>
 
-Defined in: [wasm/lib/detailed/interfaces.ts:542](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/interfaces.ts#L542)
+Defined in: [wasm/lib/detailed/interfaces.ts:542](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/interfaces.ts#L542)
 
 Same as [ITransaction](./ITransaction), but marks operations as encrypted using given keys, which will be encrypted upon
 ITransaction.sign.
@@ -45,7 +45,7 @@ tx.startEncrypt(myPublicKey).pushOperation({
 
 > **stopEncrypt**(): `StopEncryptResult`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:550](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/interfaces.ts#L550)
+Defined in: [wasm/lib/detailed/interfaces.ts:550](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/interfaces.ts#L550)
 
 Stops encryption chain
 

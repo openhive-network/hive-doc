@@ -4,7 +4,7 @@
 
 > **createHiveChain**(`options?`): `Promise`\<[`IHiveChainInterface`](../interfaces/IHiveChainInterface)\>
 
-Defined in: [wasm/lib/index.ts:67](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/index.ts#L67)
+Defined in: [wasm/lib/index.ts:67](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/index.ts#L67)
 
 Creates a Wax Hive chain instance
 

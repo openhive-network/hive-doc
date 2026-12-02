@@ -2,7 +2,7 @@
 
 # Interface: IOnlineSignatureProvider
 
-Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:57](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/extensions/signatures/index.ts#L57)
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:57](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/extensions/signatures/index.ts#L57)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:57](https://gitlab
 
 > **signTransaction**(`transaction`): `Promise`\<`void`\>
 
-Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:65](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/extensions/signatures/index.ts#L65)
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:65](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/extensions/signatures/index.ts#L65)
 
 Signs a transaction by signing a digest of the transaction
 

@@ -2,7 +2,7 @@
 
 # Class: WaxError
 
-Defined in: [wasm/lib/detailed/errors.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/errors.ts#L6)
+Defined in: [wasm/lib/detailed/errors.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/errors.ts#L6)
 
 ## Extends
 
@@ -24,7 +24,7 @@ Defined in: [wasm/lib/detailed/errors.ts:6](https://gitlab.syncad.com/hive/wax/-
 
 > **new WaxError**(`message?`, `source?`): `WaxError`
 
-Defined in: [wasm/lib/detailed/errors.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/a16d25496931bf7989e7fb881def9b373fa78a3a/ts/wasm/lib/detailed/errors.ts#L7)
+Defined in: [wasm/lib/detailed/errors.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/errors.ts#L7)
 
 #### Parameters
 
