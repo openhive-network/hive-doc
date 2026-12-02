@@ -2,11 +2,15 @@
 
 # Interface: IBroadcastOptions
 
+Defined in: [src/interfaces.ts:9](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L9)
+
 ## Properties
 
 ### expireInMs?
 
-> `optional` **expireInMs**: `number`
+> `optional` **expireInMs?**: `number`
+
+Defined in: [src/interfaces.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L24)
 
 Time in milliseconds after which the transaction will be considered expired
 
@@ -16,15 +20,13 @@ Time in milliseconds after which the transaction will be considered expired
 6000
 ```
 
-#### Defined in
-
-[src/interfaces.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/interfaces.ts#L24)
-
 ***
 
 ### verifySignatures?
 
-> `optional` **verifySignatures**: `boolean`
+> `optional` **verifySignatures?**: `boolean`
+
+Defined in: [src/interfaces.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L16)
 
 If true, the bot will verify if the signatures in the transaction, applied on chain match the local ones
 
@@ -33,7 +35,3 @@ If true, the bot will verify if the signatures in the transaction, applied on ch
 ```ts
 false
 ```
-
-#### Defined in
-
-[src/interfaces.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/interfaces.ts#L16)

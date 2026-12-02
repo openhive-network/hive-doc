@@ -2,15 +2,21 @@
 
 # Interface: Subscribable\<T\>
 
+Defined in: [src/types/subscribable.ts:33](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/types/subscribable.ts#L33)
+
 ## Type Parameters
 
-• **T**
+### T
+
+`T`
 
 ## Methods
 
 ### subscribe()
 
 > **subscribe**(`observer`): [`Unsubscribable`](./Unsubscribable)
+
+Defined in: [src/types/subscribable.ts:34](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/types/subscribable.ts#L34)
 
 #### Parameters
 
@@ -21,7 +27,3 @@
 #### Returns
 
 [`Unsubscribable`](./Unsubscribable)
-
-#### Defined in
-
-[src/types/subscribable.ts:34](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/types/subscribable.ts#L34)

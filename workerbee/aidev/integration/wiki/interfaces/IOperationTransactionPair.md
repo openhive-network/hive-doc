@@ -2,9 +2,13 @@
 
 # Interface: IOperationTransactionPair\<OpType\>
 
+Defined in: [src/chain-observers/classifiers/operation-classifier.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/operation-classifier.ts#L5)
+
 ## Type Parameters
 
-• **OpType** = `operation`
+### OpType
+
+`OpType` = `operation`
 
 ## Properties
 
@@ -12,9 +16,7 @@
 
 > **operation**: `OpType`
 
-#### Defined in
-
-[src/chain-observers/classifiers/operation-classifier.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/operation-classifier.ts#L6)
+Defined in: [src/chain-observers/classifiers/operation-classifier.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/operation-classifier.ts#L6)
 
 ***
 
@@ -22,6 +24,4 @@
 
 > **transaction**: [`ITransactionData`](./ITransactionData)
 
-#### Defined in
-
-[src/chain-observers/classifiers/operation-classifier.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/operation-classifier.ts#L7)
+Defined in: [src/chain-observers/classifiers/operation-classifier.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/operation-classifier.ts#L7)

@@ -2,23 +2,25 @@
 
 # Class: DeclineVotingRightsClassifier
 
+Defined in: [src/chain-observers/classifiers/decline-voting-rights-classifier.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/decline-voting-rights-classifier.ts#L16)
+
 ## Extends
 
-- [`CollectorClassifierBase`](./CollectorClassifierBase)\<`object`, `IDeclineVotingRightsAccountsData`, `void`, `void`, `IDeclineVotingRightsCollectorOptions`\>
+- [`CollectorClassifierBase`](./CollectorClassifierBase)\<\{ \}, `IDeclineVotingRightsAccountsData`, `void`, `void`, `IDeclineVotingRightsCollectorOptions`\>
 
 ## Constructors
 
-### new DeclineVotingRightsClassifier()
+### Constructor
 
-> **new DeclineVotingRightsClassifier**(): [`DeclineVotingRightsClassifier`](./DeclineVotingRightsClassifier)
+> **new DeclineVotingRightsClassifier**(): `DeclineVotingRightsClassifier`
 
 #### Returns
 
-[`DeclineVotingRightsClassifier`](./DeclineVotingRightsClassifier)
+`DeclineVotingRightsClassifier`
 
 #### Inherited from
 
-[`CollectorClassifierBase`](./CollectorClassifierBase).[`constructor`](./CollectorClassifierBase#constructors)
+[`CollectorClassifierBase`](./CollectorClassifierBase).[`constructor`](./CollectorClassifierBase#constructor)
 
 ## Properties
 
@@ -26,13 +28,11 @@
 
 > **getType**: `IDeclineVotingRightsAccountsData`
 
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:26](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L26)
+
 #### Inherited from
 
 [`CollectorClassifierBase`](./CollectorClassifierBase).[`getType`](./CollectorClassifierBase#gettype)
-
-#### Defined in
-
-[src/chain-observers/classifiers/collector-classifier-base.ts:26](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/collector-classifier-base.ts#L26)
 
 ***
 
@@ -40,13 +40,11 @@
 
 > **optionsType**: `IDeclineVotingRightsCollectorOptions`
 
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L29)
+
 #### Inherited from
 
 [`CollectorClassifierBase`](./CollectorClassifierBase).[`optionsType`](./CollectorClassifierBase#optionstype)
-
-#### Defined in
-
-[src/chain-observers/classifiers/collector-classifier-base.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/collector-classifier-base.ts#L29)
 
 ***
 
@@ -54,13 +52,11 @@
 
 > **queryOptionsType**: `void`
 
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:28](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L28)
+
 #### Inherited from
 
 [`CollectorClassifierBase`](./CollectorClassifierBase).[`queryOptionsType`](./CollectorClassifierBase#queryoptionstype)
-
-#### Defined in
-
-[src/chain-observers/classifiers/collector-classifier-base.ts:28](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/collector-classifier-base.ts#L28)
 
 ***
 
@@ -68,13 +64,11 @@
 
 > **queryType**: `void`
 
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:27](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L27)
+
 #### Inherited from
 
 [`CollectorClassifierBase`](./CollectorClassifierBase).[`queryType`](./CollectorClassifierBase#querytype)
-
-#### Defined in
-
-[src/chain-observers/classifiers/collector-classifier-base.ts:27](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/collector-classifier-base.ts#L27)
 
 ***
 
@@ -82,19 +76,19 @@
 
 > **storeType**: `object`
 
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L30)
+
 #### Inherited from
 
 [`CollectorClassifierBase`](./CollectorClassifierBase).[`storeType`](./CollectorClassifierBase#storetype)
-
-#### Defined in
-
-[src/chain-observers/classifiers/collector-classifier-base.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/collector-classifier-base.ts#L30)
 
 ## Methods
 
 ### forOptions()
 
 > `static` **forOptions**(`options`): `TRegisterEvaluationContext`
+
+Defined in: [src/chain-observers/classifiers/decline-voting-rights-classifier.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/decline-voting-rights-classifier.ts#L23)
 
 #### Parameters
 
@@ -105,7 +99,3 @@
 #### Returns
 
 `TRegisterEvaluationContext`
-
-#### Defined in
-
-[src/chain-observers/classifiers/decline-voting-rights-classifier.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/decline-voting-rights-classifier.ts#L23)

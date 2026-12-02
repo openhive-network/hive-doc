@@ -2,15 +2,15 @@
 
 # Interface: IWhaleAlertMetadata
 
+Defined in: [src/chain-observers/providers/whale-alert-provider.ts:9](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/whale-alert-provider.ts#L9)
+
 ## Properties
 
 ### amount
 
 > **amount**: `asset`
 
-#### Defined in
-
-[src/chain-observers/providers/whale-alert-provider.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/whale-alert-provider.ts#L12)
+Defined in: [src/chain-observers/providers/whale-alert-provider.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/whale-alert-provider.ts#L12)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > **from**: `string`
 
-#### Defined in
-
-[src/chain-observers/providers/whale-alert-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/whale-alert-provider.ts#L10)
+Defined in: [src/chain-observers/providers/whale-alert-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/whale-alert-provider.ts#L10)
 
 ***
 
@@ -28,6 +26,4 @@
 
 > **to**: `string`
 
-#### Defined in
-
-[src/chain-observers/providers/whale-alert-provider.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/whale-alert-provider.ts#L11)
+Defined in: [src/chain-observers/providers/whale-alert-provider.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/whale-alert-provider.ts#L11)

@@ -2,9 +2,13 @@
 
 # Interface: IReblogProviderData\<TAccounts\>
 
+Defined in: [src/chain-observers/providers/reblog-provider.ts:18](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/reblog-provider.ts#L18)
+
 ## Type Parameters
 
-• **TAccounts** *extends* `TAccountName`[]
+### TAccounts
+
+`TAccounts` *extends* `TAccountName`[]
 
 ## Properties
 
@@ -12,6 +16,4 @@
 
 > **reblogs**: `Partial`\<[`TReblogProvided`](../type-aliases/TReblogProvided)\<`TAccounts`\>\>
 
-#### Defined in
-
-[src/chain-observers/providers/reblog-provider.ts:19](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/reblog-provider.ts#L19)
+Defined in: [src/chain-observers/providers/reblog-provider.ts:19](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/reblog-provider.ts#L19)

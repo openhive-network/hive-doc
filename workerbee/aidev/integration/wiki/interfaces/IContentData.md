@@ -2,12 +2,12 @@
 
 # Interface: IContentData
 
+Defined in: [src/chain-observers/classifiers/content-metadata-classifier.ts:121](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/content-metadata-classifier.ts#L121)
+
 ## Properties
 
 ### contentData
 
-> **contentData**: `Record`\<`string`, [`TContentMetadataAuthorData`](../type-aliases/TContentMetadataAuthorData)\>
+> **contentData**: `Record`\<`TAccountName`, [`TContentMetadataAuthorData`](../type-aliases/TContentMetadataAuthorData)\>
 
-#### Defined in
-
-[src/chain-observers/classifiers/content-metadata-classifier.ts:122](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/content-metadata-classifier.ts#L122)
+Defined in: [src/chain-observers/classifiers/content-metadata-classifier.ts:122](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/content-metadata-classifier.ts#L122)

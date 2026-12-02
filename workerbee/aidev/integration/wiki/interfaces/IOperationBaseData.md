@@ -2,6 +2,8 @@
 
 # Interface: IOperationBaseData
 
+Defined in: [src/chain-observers/classifiers/operation-classifier.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/operation-classifier.ts#L10)
+
 ## Extended by
 
 - [`IImpactedAccount`](./IImpactedAccount)
@@ -11,8 +13,6 @@
 
 ### operations
 
-> **operations**: `Iterable`\<[`IOperationTransactionPair`](./IOperationTransactionPair)\<`operation`\>, `any`, `any`\>
+> **operations**: `Iterable`\<[`IOperationTransactionPair`](./IOperationTransactionPair)\<`operation`\>\>
 
-#### Defined in
-
-[src/chain-observers/classifiers/operation-classifier.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/operation-classifier.ts#L11)
+Defined in: [src/chain-observers/classifiers/operation-classifier.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/operation-classifier.ts#L11)

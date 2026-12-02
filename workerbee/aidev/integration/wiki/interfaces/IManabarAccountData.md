@@ -2,12 +2,12 @@
 
 # Interface: IManabarAccountData
 
+Defined in: [src/chain-observers/classifiers/manabar-classifier.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/manabar-classifier.ts#L11)
+
 ## Properties
 
 ### manabarData
 
-> **manabarData**: `Record`\<`string`, `Partial`\<`Record`\<`EManabarType`, [`IManabarDataPercent`](./IManabarDataPercent)\>\>\>
+> **manabarData**: `Record`\<`string`, [`TManabars`](../type-aliases/TManabars)\>
 
-#### Defined in
-
-[src/chain-observers/classifiers/manabar-classifier.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/manabar-classifier.ts#L12)
+Defined in: [src/chain-observers/classifiers/manabar-classifier.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/manabar-classifier.ts#L12)

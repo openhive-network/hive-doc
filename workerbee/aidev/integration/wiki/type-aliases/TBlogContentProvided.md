@@ -2,12 +2,12 @@
 
 # Type Alias: TBlogContentProvided\<TAccounts\>
 
-> **TBlogContentProvided**\<`TAccounts`\>: \{ \[K in TAccounts\[number\]\]: IOperationTransactionPair\<comment\>\[\] \| WorkerBeeIterable\<IOperationTransactionPair\<comment\>\> \}
+> **TBlogContentProvided**\<`TAccounts`\> = \{ \[K in TAccounts\[number\]\]: IOperationTransactionPair\<comment\>\[\] \| WorkerBeeIterable\<IOperationTransactionPair\<comment\>\> \}
+
+Defined in: [src/chain-observers/providers/blog-content-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/blog-content-provider.ts#L10)
 
 ## Type Parameters
 
-• **TAccounts** *extends* `TAccountName`[]
+### TAccounts
 
-## Defined in
-
-[src/chain-observers/providers/blog-content-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/blog-content-provider.ts#L10)
+`TAccounts` *extends* `TAccountName`[]

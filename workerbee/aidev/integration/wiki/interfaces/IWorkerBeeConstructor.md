@@ -2,11 +2,15 @@
 
 # Interface: IWorkerBeeConstructor
 
+Defined in: [src/interfaces.ts:226](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L226)
+
 ## Constructors
 
-### new IWorkerBeeConstructor()
+### Constructor
 
 > **new IWorkerBeeConstructor**(`chain`): [`IWorkerBee`](./IWorkerBee)
+
+Defined in: [src/interfaces.ts:234](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L234)
 
 Constructs new WorkerBee bot object
 
@@ -25,7 +29,3 @@ Chain interface to the hive compatible chain
 #### Note
 
 If you do not register an "error" event listener, the error will be dropped silently
-
-#### Defined in
-
-[src/interfaces.ts:234](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/interfaces.ts#L234)

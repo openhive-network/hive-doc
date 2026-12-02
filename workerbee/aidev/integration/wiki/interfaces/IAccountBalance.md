@@ -2,15 +2,15 @@
 
 # Interface: IAccountBalance
 
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L29)
+
 ## Properties
 
 ### HBD
 
 > **HBD**: [`IHiveAssetWithSavingsDetailedBalance`](./IHiveAssetWithSavingsDetailedBalance)
 
-#### Defined in
-
-[src/chain-observers/classifiers/account-classifier.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/account-classifier.ts#L30)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L30)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > **HIVE**: [`IHiveAssetWithSavingsDetailedBalance`](./IHiveAssetWithSavingsDetailedBalance)
 
-#### Defined in
-
-[src/chain-observers/classifiers/account-classifier.ts:31](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/account-classifier.ts#L31)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:31](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L31)
 
 ***
 
@@ -28,6 +26,4 @@
 
 > **HP**: [`IHiveHPAssetDetailedBalance`](./IHiveHPAssetDetailedBalance)
 
-#### Defined in
-
-[src/chain-observers/classifiers/account-classifier.ts:32](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/classifiers/account-classifier.ts#L32)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:32](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L32)

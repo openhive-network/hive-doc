@@ -2,12 +2,12 @@
 
 # Type Alias: TAlarmAccounts\<TAccounts\>
 
-> **TAlarmAccounts**\<`TAccounts`\>: `{ [K in TAccounts[number]]: WorkerBeeIterable<EAlarmType> }`
+> **TAlarmAccounts**\<`TAccounts`\> = `{ [K in TAccounts[number]]: WorkerBeeIterable<EAlarmType> }`
+
+Defined in: [src/chain-observers/providers/alarm-provider.ts:19](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/alarm-provider.ts#L19)
 
 ## Type Parameters
 
-• **TAccounts** *extends* `TAccountName`[]
+### TAccounts
 
-## Defined in
-
-[src/chain-observers/providers/alarm-provider.ts:19](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/alarm-provider.ts#L19)
+`TAccounts` *extends* `TAccountName`[]

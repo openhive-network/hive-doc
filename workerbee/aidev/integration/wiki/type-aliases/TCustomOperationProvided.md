@@ -2,12 +2,12 @@
 
 # Type Alias: TCustomOperationProvided\<TOperationId\>
 
-> **TCustomOperationProvided**\<`TOperationId`\>: `{ [K in TOperationId[number]]: IOperationTransactionPair<custom_json>[] }`
+> **TCustomOperationProvided**\<`TOperationId`\> = `{ [K in TOperationId[number]]: IOperationTransactionPair<custom_json>[] }`
+
+Defined in: [src/chain-observers/providers/custom-operation-provider.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/custom-operation-provider.ts#L7)
 
 ## Type Parameters
 
-• **TOperationId** *extends* `string`[]
+### TOperationId
 
-## Defined in
-
-[src/chain-observers/providers/custom-operation-provider.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/custom-operation-provider.ts#L7)
+`TOperationId` *extends* `string`[]

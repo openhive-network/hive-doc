@@ -2,12 +2,12 @@
 
 # Type Alias: TManabarProvided\<TAccounts\>
 
-> **TManabarProvided**\<`TAccounts`\>: `{ [K in TAccounts[number]]: TManabars }`
+> **TManabarProvided**\<`TAccounts`\> = `{ [K in TAccounts[number]]: TManabars }`
+
+Defined in: [src/chain-observers/providers/manabar-provider.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/manabar-provider.ts#L7)
 
 ## Type Parameters
 
-• **TAccounts** *extends* `TAccountName`[]
+### TAccounts
 
-## Defined in
-
-[src/chain-observers/providers/manabar-provider.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/manabar-provider.ts#L7)
+`TAccounts` *extends* `TAccountName`[]

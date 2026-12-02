@@ -2,9 +2,13 @@
 
 # Interface: ICommentMetadataProviderData\<TAccounts\>
 
+Defined in: [src/chain-observers/providers/content-metadata-provider.ts:22](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/content-metadata-provider.ts#L22)
+
 ## Type Parameters
 
-• **TAccounts** *extends* `TAccountName`[]
+### TAccounts
+
+`TAccounts` *extends* `TAccountName`[]
 
 ## Properties
 
@@ -12,6 +16,4 @@
 
 > **commentsMetadata**: `Partial`\<[`TContentMetadataProvided`](../type-aliases/TContentMetadataProvided)\<`TAccounts`\>\>
 
-#### Defined in
-
-[src/chain-observers/providers/content-metadata-provider.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/content-metadata-provider.ts#L23)
+Defined in: [src/chain-observers/providers/content-metadata-provider.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/content-metadata-provider.ts#L23)

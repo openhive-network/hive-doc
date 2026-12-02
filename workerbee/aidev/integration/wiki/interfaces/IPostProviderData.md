@@ -2,9 +2,13 @@
 
 # Interface: IPostProviderData\<TAccounts\>
 
+Defined in: [src/chain-observers/providers/blog-content-provider.ts:33](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/blog-content-provider.ts#L33)
+
 ## Type Parameters
 
-• **TAccounts** *extends* `TAccountName`[]
+### TAccounts
+
+`TAccounts` *extends* `TAccountName`[]
 
 ## Properties
 
@@ -12,6 +16,4 @@
 
 > **posts**: `Partial`\<[`TBlogContentProvided`](../type-aliases/TBlogContentProvided)\<`TAccounts`\>\>
 
-#### Defined in
-
-[src/chain-observers/providers/blog-content-provider.ts:34](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/blog-content-provider.ts#L34)
+Defined in: [src/chain-observers/providers/blog-content-provider.ts:34](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/blog-content-provider.ts#L34)

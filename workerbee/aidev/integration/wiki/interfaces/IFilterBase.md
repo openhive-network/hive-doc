@@ -2,11 +2,15 @@
 
 # Interface: IFilterBase
 
+Defined in: [src/chain-observers/filters/filter-base.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/filters/filter-base.ts#L5)
+
 ## Methods
 
 ### match()
 
 > **match**(`data`): `Promise`\<`boolean`\>
+
+Defined in: [src/chain-observers/filters/filter-base.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/filters/filter-base.ts#L7)
 
 #### Parameters
 
@@ -18,20 +22,14 @@
 
 `Promise`\<`boolean`\>
 
-#### Defined in
-
-[src/chain-observers/filters/filter-base.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/filters/filter-base.ts#L7)
-
 ***
 
 ### usedContexts()?
 
 > `optional` **usedContexts**(): `TRegisterEvaluationContext`[]
 
+Defined in: [src/chain-observers/filters/filter-base.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/filters/filter-base.ts#L6)
+
 #### Returns
 
 `TRegisterEvaluationContext`[]
-
-#### Defined in
-
-[src/chain-observers/filters/filter-base.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/filters/filter-base.ts#L6)

@@ -2,38 +2,62 @@
 
 # Type Alias: TNewAccountProvided
 
-> **TNewAccountProvided**: `object`
+> **TNewAccountProvided** = `object`
 
-## Type declaration
+Defined in: [src/chain-observers/providers/new-account-provider.ts:8](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L8)
+
+## Properties
 
 ### accountName
 
 > **accountName**: `TAccountName`
 
+Defined in: [src/chain-observers/providers/new-account-provider.ts:9](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L9)
+
+***
+
 ### active
 
 > **active**: `authority`
+
+Defined in: [src/chain-observers/providers/new-account-provider.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L12)
+
+***
 
 ### creator
 
 > **creator**: `TAccountName`
 
+Defined in: [src/chain-observers/providers/new-account-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L10)
+
+***
+
 ### jsonMetadata
 
 > **jsonMetadata**: `Record`\<`string`, `unknown`\>
+
+Defined in: [src/chain-observers/providers/new-account-provider.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L15)
+
+***
 
 ### memo
 
 > **memo**: `TPublicKey`
 
+Defined in: [src/chain-observers/providers/new-account-provider.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L14)
+
+***
+
 ### owner
 
 > **owner**: `authority`
+
+Defined in: [src/chain-observers/providers/new-account-provider.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L11)
+
+***
 
 ### posting
 
 > **posting**: `authority`
 
-## Defined in
-
-[src/chain-observers/providers/new-account-provider.ts:8](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/new-account-provider.ts#L8)
+Defined in: [src/chain-observers/providers/new-account-provider.ts:13](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L13)

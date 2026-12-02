@@ -2,12 +2,12 @@
 
 # Type Alias: TTransactionProvider\<TIdOfTx\>
 
-> **TTransactionProvider**\<`TIdOfTx`\>: `{ [K in TIdOfTx[number]]: transaction }`
+> **TTransactionProvider**\<`TIdOfTx`\> = `{ [K in TIdOfTx[number]]: transaction }`
+
+Defined in: [src/chain-observers/providers/transaction-provider.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/transaction-provider.ts#L7)
 
 ## Type Parameters
 
-• **TIdOfTx** *extends* `string`[]
+### TIdOfTx
 
-## Defined in
-
-[src/chain-observers/providers/transaction-provider.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/fb60e1d5c2be40756d833b36480b9d3eabe9b5bc/src/chain-observers/providers/transaction-provider.ts#L7)
+`TIdOfTx` *extends* `string`[]
