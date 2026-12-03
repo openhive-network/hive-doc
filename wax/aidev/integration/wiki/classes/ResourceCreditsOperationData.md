@@ -2,11 +2,15 @@
 
 # Class: ResourceCreditsOperationData
 
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/rc.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L4)
+
 ## Constructors
 
-### new ResourceCreditsOperationData()
+### Constructor
 
-> **new ResourceCreditsOperationData**(`from`, `rc`, `delegatees`): [`ResourceCreditsOperationData`](./ResourceCreditsOperationData)
+> **new ResourceCreditsOperationData**(`from`, `rc`, `delegatees`): `ResourceCreditsOperationData`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/rc.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L5)
 
 #### Parameters
 
@@ -24,11 +28,7 @@
 
 #### Returns
 
-[`ResourceCreditsOperationData`](./ResourceCreditsOperationData)
-
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/rc.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L5)
+`ResourceCreditsOperationData`
 
 ## Properties
 
@@ -36,9 +36,7 @@
 
 > `readonly` **delegatees**: `string`[]
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/rc.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L8)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/rc.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L8)
 
 ***
 
@@ -46,9 +44,7 @@
 
 > `readonly` **from**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/rc.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L6)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/rc.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L6)
 
 ***
 
@@ -56,6 +52,4 @@
 
 > `readonly` **rc**: [`NaiAsset`](../interfaces/NaiAsset)
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/rc.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L7)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/rc.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/rc.ts#L7)

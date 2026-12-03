@@ -2,12 +2,12 @@
 
 # Type Alias: DeepReadonlyObject\<T\>
 
-> **DeepReadonlyObject**\<`T`\>: `{ readonly [P in keyof T]: DeepReadonly<T[P]> }`
+> **DeepReadonlyObject**\<`T`\> = `{ readonly [P in keyof T]: DeepReadonly<T[P]> }`
+
+Defined in: [wasm/lib/detailed/formatters/types.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/formatters/types.ts#L17)
 
 ## Type Parameters
 
-• **T**
+### T
 
-## Defined in
-
-[wasm/lib/detailed/formatters/types.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/formatters/types.ts#L17)
+`T`

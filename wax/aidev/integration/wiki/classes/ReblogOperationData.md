@@ -2,11 +2,15 @@
 
 # Class: ReblogOperationData
 
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L4)
+
 ## Constructors
 
-### new ReblogOperationData()
+### Constructor
 
-> **new ReblogOperationData**(`account`, `author`, `permlink`): [`ReblogOperationData`](./ReblogOperationData)
+> **new ReblogOperationData**(`account`, `author`, `permlink`): `ReblogOperationData`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L5)
 
 #### Parameters
 
@@ -24,11 +28,7 @@
 
 #### Returns
 
-[`ReblogOperationData`](./ReblogOperationData)
-
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/follow.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L5)
+`ReblogOperationData`
 
 ## Properties
 
@@ -36,9 +36,7 @@
 
 > `readonly` **account**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/follow.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L6)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L6)
 
 ***
 
@@ -46,9 +44,7 @@
 
 > `readonly` **author**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/follow.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L7)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L7)
 
 ***
 
@@ -56,6 +52,4 @@
 
 > `readonly` **permlink**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/follow.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L8)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L8)

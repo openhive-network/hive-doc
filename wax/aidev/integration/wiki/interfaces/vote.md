@@ -2,6 +2,8 @@
 
 # Interface: vote
 
+Defined in: wasm/lib/proto/vote.ts:42
+
 A user may upvote or downvote a post or a comment.
 
 A user has a voting power. The max voting power depends on HP.
@@ -24,16 +26,16 @@ By default the author reward is paid 50% HP and 50 % HBD.
 
 A user who votes for the post or the comment may receive the curation reward. It is paid 100% HP. Its share depends on:
 - voting power
-- weight of the vote – a user may decide about the weight of the vote
-- the time when they vote – the sooner you vote, the higher the share in the curation reward (the first 24 h
-  the weight of the vote is 100% - early voting, next 48 hours the weight is divided by 2, then – till the 7th day - it is divided by 8)
+- weight of the vote - a user may decide about the weight of the vote
+- the time when they vote - the sooner you vote, the higher the share in the curation reward (the first 24 h
+  the weight of the vote is 100% - early voting, next 48 hours the weight is divided by 2, then - till the 7th day - it is divided by 8)
 
 When a post or a comment receives a reward, it is divided between the author's reward and the curation reward.
 The curation reward is shared among curators.
 
 The calculated reward should be more than 0.02 HBD to be paid, if it is less, it is not paid.
 
-A downvoting user doesn’t receive the curation reward.
+A downvoting user doesn't receive the curation reward.
 Downvoting may affect the author of the comment's reputation when a user who downvotes has a higher reputation than the author.
 
 Description https://gitlab.syncad.com/hive/hive/-/blob/develop/doc/devs/operations/00_vote.md?ref_type=heads
@@ -44,13 +46,13 @@ Description https://gitlab.syncad.com/hive/hive/-/blob/develop/doc/devs/operatio
 
 > **author**: `string`
 
+Defined in: wasm/lib/proto/vote.ts:46
+
 #### Param
 
+**author**
+
 Account name, the author of the post or the comment.
-
-#### Defined in
-
-wasm/lib/proto/vote.ts:46
 
 ***
 
@@ -58,13 +60,13 @@ wasm/lib/proto/vote.ts:46
 
 > **permlink**: `string`
 
+Defined in: wasm/lib/proto/vote.ts:48
+
 #### Param
 
+**permlink**
+
 The identifier of the post or comment.
-
-#### Defined in
-
-wasm/lib/proto/vote.ts:48
 
 ***
 
@@ -72,13 +74,13 @@ wasm/lib/proto/vote.ts:48
 
 > **voter**: `string`
 
+Defined in: wasm/lib/proto/vote.ts:44
+
 #### Param
 
+**voter**
+
 Account name.
-
-#### Defined in
-
-wasm/lib/proto/vote.ts:44
 
 ***
 
@@ -86,13 +88,13 @@ wasm/lib/proto/vote.ts:44
 
 > **weight**: `number`
 
+Defined in: wasm/lib/proto/vote.ts:55
+
 #### Param
+
+**weight**
 
 It defines how many percent of the non-used voting power a user wants to use.
                          Allowed values from -10000 (-100%) to 10000 (100%).
                          Downvotes: from -10000 (-100%) to 0.
                          Upvotes: from 0 to 10000 (100%).
-
-#### Defined in
-
-wasm/lib/proto/vote.ts:55

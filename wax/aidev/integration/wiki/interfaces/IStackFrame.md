@@ -2,15 +2,15 @@
 
 # Interface: IStackFrame
 
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/cxx_exception_data.ts#L19)
+
 ## Properties
 
 ### context
 
 > **context**: [`IStackContext`](./IStackContext)
 
-#### Defined in
-
-[wasm/lib/detailed/cxx\_exception\_data.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/cxx_exception_data.ts#L20)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/cxx_exception_data.ts#L20)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > **data**: `Record`\<`string`, `any`\>
 
-#### Defined in
-
-[wasm/lib/detailed/cxx\_exception\_data.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/cxx_exception_data.ts#L22)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/cxx_exception_data.ts#L22)
 
 ***
 
@@ -28,6 +26,4 @@
 
 > **format**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/cxx\_exception\_data.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/cxx_exception_data.ts#L21)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/cxx_exception_data.ts#L21)

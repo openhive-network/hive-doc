@@ -2,12 +2,12 @@
 
 # Interface: GetBlockResponse
 
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/block_api/get_block.ts#L7)
+
 ## Properties
 
 ### block?
 
-> `optional` **block**: [`ApiBlock`](./ApiBlock)
+> `optional` **block?**: [`ApiBlock`](./ApiBlock)
 
-#### Defined in
-
-[wasm/lib/detailed/api/block\_api/get\_block.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/block_api/get_block.ts#L8)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/block_api/get_block.ts#L8)

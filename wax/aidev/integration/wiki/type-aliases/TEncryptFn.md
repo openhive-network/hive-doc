@@ -1,8 +1,10 @@
 [@hiveio/wax](../globals) / TEncryptFn
 
-# Type Alias: TEncryptFn()
+# Type Alias: TEncryptFn
 
-> **TEncryptFn**: (`data`) => `string`
+> **TEncryptFn** = (`data`) => `string`
+
+Defined in: [wasm/lib/detailed/encryption\_visitor.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/encryption_visitor.ts#L4)
 
 ## Parameters
 
@@ -13,7 +15,3 @@
 ## Returns
 
 `string`
-
-## Defined in
-
-[wasm/lib/detailed/encryption\_visitor.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/encryption_visitor.ts#L4)

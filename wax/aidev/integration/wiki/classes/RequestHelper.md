@@ -2,15 +2,17 @@
 
 # Class: RequestHelper
 
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:32](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/util/request_helper.ts#L32)
+
 ## Constructors
 
-### new RequestHelper()
+### Constructor
 
-> **new RequestHelper**(): [`RequestHelper`](./RequestHelper)
+> **new RequestHelper**(): `RequestHelper`
 
 #### Returns
 
-[`RequestHelper`](./RequestHelper)
+`RequestHelper`
 
 ## Methods
 
@@ -18,11 +20,15 @@
 
 > **request**\<`TResponse`\>(`config`): `Promise`\<[`IDetailedResponseData`](../interfaces/IDetailedResponseData)\<`TResponse`\>\>
 
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:125](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/util/request_helper.ts#L125)
+
 Requests given resource with timings
 
 #### Type Parameters
 
-• **TResponse** *extends* `string` \| `object` = `string`
+##### TResponse
+
+`TResponse` *extends* `string` \| `object` = `string`
 
 #### Parameters
 
@@ -57,7 +63,3 @@ Request was aborted by the user agent
 #### Throws
 
 Request failed without receiving a response (e.g. network or CORS error)
-
-#### Defined in
-
-[wasm/lib/detailed/util/request\_helper.ts:125](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/util/request_helper.ts#L125)

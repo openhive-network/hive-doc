@@ -1,6 +1,8 @@
 [@hiveio/wax](../globals) / OperationBase
 
-# Class: `abstract` OperationBase
+# Abstract Class: OperationBase
+
+Defined in: [wasm/lib/detailed/operation\_base.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/operation_base.ts#L8)
 
 ## Extended by
 
@@ -12,19 +14,21 @@
 
 ## Constructors
 
-### new OperationBase()
+### Constructor
 
-> **new OperationBase**(): [`OperationBase`](./OperationBase)
+> **new OperationBase**(): `OperationBase`
 
 #### Returns
 
-[`OperationBase`](./OperationBase)
+`OperationBase`
 
 ## Methods
 
 ### finalize()
 
-> `abstract` **finalize**(`sink`): `Iterable`\<[`operation`](../interfaces/operation), `any`, `any`\>
+> `abstract` **finalize**(`sink`): `Iterable`\<[`operation`](../interfaces/operation)\>
+
+Defined in: [wasm/lib/detailed/operation\_base.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/operation_base.ts#L9)
 
 #### Parameters
 
@@ -34,8 +38,4 @@
 
 #### Returns
 
-`Iterable`\<[`operation`](../interfaces/operation), `any`, `any`\>
-
-#### Defined in
-
-[wasm/lib/detailed/operation\_base.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/operation_base.ts#L9)
+`Iterable`\<[`operation`](../interfaces/operation)\>

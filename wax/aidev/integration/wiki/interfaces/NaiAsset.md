@@ -2,15 +2,15 @@
 
 # Interface: NaiAsset
 
+Defined in: [wasm/lib/detailed/api/types/asset.ts:1](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/asset.ts#L1)
+
 ## Properties
 
 ### amount
 
 > **amount**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/asset.ts:2](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/asset.ts#L2)
+Defined in: [wasm/lib/detailed/api/types/asset.ts:2](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/asset.ts#L2)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > **nai**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/asset.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/asset.ts#L4)
+Defined in: [wasm/lib/detailed/api/types/asset.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/asset.ts#L4)
 
 ***
 
@@ -28,6 +26,4 @@
 
 > **precision**: `number`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/asset.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/asset.ts#L3)
+Defined in: [wasm/lib/detailed/api/types/asset.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/asset.ts#L3)

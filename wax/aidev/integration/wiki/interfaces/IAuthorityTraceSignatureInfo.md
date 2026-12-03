@@ -2,6 +2,8 @@
 
 # Interface: IAuthorityTraceSignatureInfo
 
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:112](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L112)
+
 Holds data produced during authority verification process.
 
 ## Properties
@@ -10,9 +12,7 @@ Holds data produced during authority verification process.
 
 > **signature**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/verify\_authority\_trace\_interface.ts:114](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L114)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:114](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L114)
 
 ***
 
@@ -20,6 +20,4 @@ Holds data produced during authority verification process.
 
 > **signatureKey**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/verify\_authority\_trace\_interface.ts:113](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L113)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:113](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L113)

@@ -2,15 +2,15 @@
 
 # Interface: ApiWitness
 
+Defined in: [wasm/lib/detailed/api/types/witness.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L3)
+
 ## Properties
 
 ### created
 
 > **created**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L6)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L6)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > **id**: `number`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L4)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L4)
 
 ***
 
@@ -28,9 +26,7 @@
 
 > **last\_confirmed\_block\_num**: `number`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L9)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L9)
 
 ***
 
@@ -38,9 +34,7 @@
 
 > **owner**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L5)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L5)
 
 ***
 
@@ -48,9 +42,7 @@
 
 > **runningVersion**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L10)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L10)
 
 ***
 
@@ -58,9 +50,7 @@
 
 > **signing\_key**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L7)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L7)
 
 ***
 
@@ -68,6 +58,4 @@
 
 > **total\_missed**: `number`
 
-#### Defined in
-
-[wasm/lib/detailed/api/types/witness.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/api/types/witness.ts#L8)
+Defined in: [wasm/lib/detailed/api/types/witness.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/api/types/witness.ts#L8)

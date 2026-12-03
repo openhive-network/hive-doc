@@ -2,7 +2,9 @@
 
 # Function: WaxFormattable()
 
-> **WaxFormattable**(`options`?): [`TWaxFormatterDecorator`](../type-aliases/TWaxFormatterDecorator)
+> **WaxFormattable**(`options?`): [`TWaxFormatterDecorator`](../type-aliases/TWaxFormatterDecorator)
+
+Defined in: [wasm/lib/detailed/decorators/formatters.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/decorators/formatters.ts#L54)
 
 When used on method, marks that this method is intended to be used for wax formatting with given property matching.
 When no options provided, method name is used for property matching
@@ -11,9 +13,9 @@ When no options provided, method name is used for property matching
 
 ### options?
 
-property to match or decorator options
+`string` \| [`IWaxFormatterDecoratorOptions`](../interfaces/IWaxFormatterDecoratorOptions)\<`any`\>
 
-`string` | [`IWaxFormatterDecoratorOptions`](../interfaces/IWaxFormatterDecoratorOptions)\<`any`\>
+property to match or decorator options
 
 ## Returns
 
@@ -21,13 +23,11 @@ property to match or decorator options
 
 ## Example
 
+**Simple wax decorator usage**
+
 ```typescript
 ;@WaxFormattable()
 public prop(value: Date): string {
   return value.toString();
 }
 ```
-
-## Defined in
-
-[wasm/lib/detailed/decorators/formatters.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/decorators/formatters.ts#L54)

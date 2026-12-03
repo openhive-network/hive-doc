@@ -2,15 +2,15 @@
 
 # Enumeration: EManabarType
 
+Defined in: [wasm/lib/detailed/chain\_api.ts:18](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/chain_api.ts#L18)
+
 ## Enumeration Members
 
 ### DOWNVOTE
 
 > **DOWNVOTE**: `1`
 
-#### Defined in
-
-[wasm/lib/detailed/chain\_api.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/chain_api.ts#L20)
+Defined in: [wasm/lib/detailed/chain\_api.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/chain_api.ts#L20)
 
 ***
 
@@ -18,9 +18,7 @@
 
 > **RC**: `2`
 
-#### Defined in
-
-[wasm/lib/detailed/chain\_api.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/chain_api.ts#L21)
+Defined in: [wasm/lib/detailed/chain\_api.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/chain_api.ts#L21)
 
 ***
 
@@ -28,6 +26,4 @@
 
 > **UPVOTE**: `0`
 
-#### Defined in
-
-[wasm/lib/detailed/chain\_api.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/chain_api.ts#L19)
+Defined in: [wasm/lib/detailed/chain\_api.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/chain_api.ts#L19)

@@ -2,8 +2,6 @@
 
 # Type Alias: TBinaryBuffer
 
-> **TBinaryBuffer**: `ArrayBufferLike` \| `ArrayBufferView` \| `Uint8Array`
+> **TBinaryBuffer** = `ArrayBufferLike` \| `ArrayBufferView` \| `Uint8Array`
 
-## Defined in
-
-[wasm/lib/detailed/extensions/signatures/extension\_helpers.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/extensions/signatures/extension_helpers.ts#L20)
+Defined in: [wasm/lib/detailed/extensions/signatures/extension\_helpers.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/extensions/signatures/extension_helpers.ts#L20)

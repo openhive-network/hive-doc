@@ -2,6 +2,8 @@
 
 # Interface: IBinaryViewScalarNode
 
+Defined in: [wasm/lib/detailed/interfaces.ts:38](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L38)
+
 ## Extends
 
 - [`IBinaryViewBaseNode`](./IBinaryViewBaseNode)
@@ -12,13 +14,11 @@
 
 > **key**: `string`
 
+Defined in: [wasm/lib/detailed/interfaces.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L33)
+
 #### Inherited from
 
 [`IBinaryViewBaseNode`](./IBinaryViewBaseNode).[`key`](./IBinaryViewBaseNode#key)
-
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L33)
 
 ***
 
@@ -26,13 +26,11 @@
 
 > **offset**: `number`
 
+Defined in: [wasm/lib/detailed/interfaces.ts:34](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L34)
+
 #### Inherited from
 
 [`IBinaryViewBaseNode`](./IBinaryViewBaseNode).[`offset`](./IBinaryViewBaseNode#offset)
-
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:34](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L34)
 
 ***
 
@@ -40,13 +38,11 @@
 
 > **size**: `number`
 
+Defined in: [wasm/lib/detailed/interfaces.ts:35](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L35)
+
 #### Inherited from
 
 [`IBinaryViewBaseNode`](./IBinaryViewBaseNode).[`size`](./IBinaryViewBaseNode#size)
-
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:35](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L35)
 
 ***
 
@@ -54,9 +50,7 @@
 
 > **type**: `"scalar"`
 
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:39](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L39)
+Defined in: [wasm/lib/detailed/interfaces.ts:39](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L39)
 
 ***
 
@@ -64,6 +58,4 @@
 
 > **value**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:40](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L40)
+Defined in: [wasm/lib/detailed/interfaces.ts:40](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L40)

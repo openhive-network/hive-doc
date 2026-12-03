@@ -2,15 +2,20 @@
 
 # Interface: IWaxOptionsChain
 
+Defined in: [wasm/lib/detailed/interfaces.ts:197](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L197)
+
 ## Extends
 
-- [`IWaxOptions`](./IWaxOptions).[`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions)
+- [`IWaxOptions`](./IWaxOptions)
+- [`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions)
 
 ## Properties
 
 ### apiEndpoint
 
 > **apiEndpoint**: `string`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:127](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L127)
 
 Endpoint for all of the API requests
 
@@ -24,15 +29,13 @@ Endpoint for all of the API requests
 
 [`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions).[`apiEndpoint`](./IWaxChainExtendibleOptions#apiendpoint)
 
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:121](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L121)
-
 ***
 
 ### apiTimeout
 
 > **apiTimeout**: `number`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:155](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L155)
 
 Timeout for all of the API requests in milliseconds.
 Set to 0 to disable timeout
@@ -47,31 +50,48 @@ Set to 0 to disable timeout
 
 [`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions).[`apiTimeout`](./IWaxChainExtendibleOptions#apitimeout)
 
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:149](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L149)
-
 ***
 
 ### chainId
 
 > **chainId**: `string`
 
+Defined in: [wasm/lib/detailed/interfaces.ts:117](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L117)
+
 Chain id in hex string format
 
 #### Inherited from
 
-[`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions).[`chainId`](./IWaxChainExtendibleOptions#chainid)
+[`IWaxOptions`](./IWaxOptions).[`chainId`](./IWaxOptions#chainid)
 
-#### Defined in
+***
 
-[wasm/lib/detailed/interfaces.ts:111](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L111)
+### enableLogs?
+
+> `optional` **enableLogs?**: `boolean`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:185](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L185)
+
+Whether the WASM module may write its logs (e.g. the hive protocol `ilog` / `wlog` / `elog` messages) to the console.
+Set to false to silence all of the WASM module output.
+
+#### Default
+
+```ts
+true
+```
+
+#### Inherited from
+
+[`IWaxOptions`](./IWaxOptions).[`enableLogs`](./IWaxOptions#enablelogs)
 
 ***
 
 ### restApiEndpoint
 
 > **restApiEndpoint**: `string`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:135](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L135)
 
 Endpoint for all of the REST API requests
 
@@ -85,15 +105,13 @@ Endpoint for all of the REST API requests
 
 [`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions).[`restApiEndpoint`](./IWaxChainExtendibleOptions#restapiendpoint)
 
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:129](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L129)
-
 ***
 
 ### wasmLocation?
 
-> `optional` **wasmLocation**: `string`
+> `optional` **wasmLocation?**: `string`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:176](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L176)
 
 The path to the WASM file. It can be a relative path or an absolute URL
 If not specified, the default path is used: "./build_wasm/wax.common.wasm" (may change if bundled)
@@ -113,15 +131,13 @@ Note: When you don't have your WASM file served from the static directory (such 
 
 [`IWaxOptions`](./IWaxOptions).[`wasmLocation`](./IWaxOptions#wasmlocation)
 
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:170](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L170)
-
 ***
 
 ### waxApiCaller?
 
-> `optional` **waxApiCaller**: `string`
+> `optional` **waxApiCaller?**: `string`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:146](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L146)
 
 X-Wax-Api-Caller header value for all requests (both API and REST API).
 This header is used to identify the application making requests to the server.
@@ -137,7 +153,3 @@ undefined
 #### Inherited from
 
 [`IWaxChainExtendibleOptions`](./IWaxChainExtendibleOptions).[`waxApiCaller`](./IWaxChainExtendibleOptions#waxapicaller)
-
-#### Defined in
-
-[wasm/lib/detailed/interfaces.ts:140](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L140)

@@ -2,11 +2,15 @@
 
 # Interface: IOnlineSignatureProvider
 
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:57](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/extensions/signatures/index.ts#L57)
+
 ## Methods
 
 ### signTransaction()
 
 > **signTransaction**(`transaction`): `Promise`\<`void`\>
+
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:65](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/extensions/signatures/index.ts#L65)
 
 Signs a transaction by signing a digest of the transaction
 
@@ -23,7 +27,3 @@ transaction to be signed
 `Promise`\<`void`\>
 
 resolves when the wallet finished signing (signature(s) appended internally)
-
-#### Defined in
-
-[wasm/lib/detailed/extensions/signatures/index.ts:65](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/extensions/signatures/index.ts#L65)

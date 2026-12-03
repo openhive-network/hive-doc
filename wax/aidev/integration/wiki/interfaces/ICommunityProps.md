@@ -2,11 +2,15 @@
 
 # Interface: ICommunityProps
 
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:49](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L49)
+
 ## Properties
 
 ### about?
 
-> `optional` **about**: `string`
+> `optional` **about?**: `string`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:63](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L63)
 
 Community about
 
@@ -16,15 +20,13 @@ Community about
 ""
 ```
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:63](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L63)
-
 ***
 
 ### description?
 
-> `optional` **description**: `string`
+> `optional` **description?**: `string`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:87](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L87)
 
 Community description
 
@@ -34,15 +36,13 @@ Community description
 ""
 ```
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:87](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L87)
-
 ***
 
 ### flag\_text?
 
-> `optional` **flag\_text**: `string`
+> `optional` **flag\_text?**: `string`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:95](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L95)
 
 Community rules
 
@@ -52,15 +52,13 @@ Community rules
 ""
 ```
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:95](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L95)
-
 ***
 
 ### is\_nsfw?
 
-> `optional` **is\_nsfw**: `boolean`
+> `optional` **is\_nsfw?**: `boolean`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:71](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L71)
 
 Is Not Safe For Work
 
@@ -70,15 +68,13 @@ Is Not Safe For Work
 false
 ```
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:71](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L71)
-
 ***
 
 ### lang?
 
-> `optional` **lang**: `string`
+> `optional` **lang?**: `string`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:79](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L79)
 
 Community language
 
@@ -88,18 +84,12 @@ Community language
 ESupportedLanguages.ENGLISH
 ```
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:79](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L79)
-
 ***
 
 ### title
 
 > **title**: `string`
 
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:55](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L55)
+
 Community title
-
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:55](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L55)

@@ -2,26 +2,38 @@
 
 # Type Alias: TTransactionRequiredAuthorities
 
-> **TTransactionRequiredAuthorities**: `object`
+> **TTransactionRequiredAuthorities** = `object`
 
-## Type declaration
+Defined in: [wasm/lib/detailed/transaction.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/transaction.ts#L29)
+
+## Properties
 
 ### active
 
 > **active**: `Set`\<`string`\>
 
+Defined in: [wasm/lib/detailed/transaction.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/transaction.ts#L31)
+
+***
+
 ### other
 
 > **other**: [`authority`](../interfaces/authority)[]
+
+Defined in: [wasm/lib/detailed/transaction.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/transaction.ts#L33)
+
+***
 
 ### owner
 
 > **owner**: `Set`\<`string`\>
 
+Defined in: [wasm/lib/detailed/transaction.ts:32](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/transaction.ts#L32)
+
+***
+
 ### posting
 
 > **posting**: `Set`\<`string`\>
 
-## Defined in
-
-[wasm/lib/detailed/transaction.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/transaction.ts#L29)
+Defined in: [wasm/lib/detailed/transaction.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/transaction.ts#L30)

@@ -2,14 +2,14 @@
 
 # Type Alias: NoOverride
 
-> **NoOverride**: `object`
+> **NoOverride** = `object`
 
-## Type declaration
+Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/visitor.ts#L20)
+
+## Properties
 
 ### \[\_\]
 
-> **\[\_\]**: *typeof* [`_`](../variables)
+> **\[\_\]**: *typeof* [`_`](../variables/_)
 
-## Defined in
-
-[wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/visitor.ts#L20)
+Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/visitor.ts#L20)

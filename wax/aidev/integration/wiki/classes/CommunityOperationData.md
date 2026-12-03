@@ -2,11 +2,15 @@
 
 # Class: CommunityOperationData
 
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:27](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L27)
+
 ## Constructors
 
-### new CommunityOperationData()
+### Constructor
 
-> **new CommunityOperationData**(`accounts`, `community`, `data`): [`CommunityOperationData`](./CommunityOperationData)
+> **new CommunityOperationData**(`accounts`, `community`, `data`): `CommunityOperationData`
+
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:28](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L28)
 
 #### Parameters
 
@@ -24,11 +28,7 @@
 
 #### Returns
 
-[`CommunityOperationData`](./CommunityOperationData)
-
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:28](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L28)
+`CommunityOperationData`
 
 ## Properties
 
@@ -36,9 +36,7 @@
 
 > `readonly` **accounts**: `string`[]
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L29)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L29)
 
 ***
 
@@ -46,9 +44,7 @@
 
 > `readonly` **community**: `string`
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L30)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L30)
 
 ***
 
@@ -56,6 +52,4 @@
 
 > `readonly` **data**: [`TCommunityRules`](../type-aliases/TCommunityRules)
 
-#### Defined in
-
-[wasm/lib/detailed/hive\_apps\_operations/community.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L31)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/community.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/community.ts#L31)

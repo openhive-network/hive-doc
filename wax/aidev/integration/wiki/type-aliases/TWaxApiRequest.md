@@ -2,36 +2,56 @@
 
 # Type Alias: TWaxApiRequest\<TReq, TRes\>
 
-> **TWaxApiRequest**\<`TReq`, `TRes`\>: `object`
+> **TWaxApiRequest**\<`TReq`, `TRes`\> = `object`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:1145](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L1145)
 
 ## Type Parameters
 
-• **TReq**
+### TReq
 
-• **TRes**
+`TReq`
 
-## Type declaration
+### TRes
+
+`TRes`
+
+## Properties
 
 ### method?
 
-> `readonly` `optional` **method**: `string`
+> `readonly` `optional` **method?**: `string`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:1149](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L1149)
+
+***
 
 ### params
 
 > `readonly` **params**: `TReq`
 
+Defined in: [wasm/lib/detailed/interfaces.ts:1146](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L1146)
+
+***
+
 ### responseArray?
 
-> `readonly` `optional` **responseArray**: `boolean`
+> `readonly` `optional` **responseArray?**: `boolean`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:1148](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L1148)
+
+***
 
 ### result
 
 > `readonly` **result**: `TRes`
 
+Defined in: [wasm/lib/detailed/interfaces.ts:1147](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L1147)
+
+***
+
 ### urlPath?
 
-> `readonly` `optional` **urlPath**: `string`
+> `readonly` `optional` **urlPath?**: `string`
 
-## Defined in
-
-[wasm/lib/detailed/interfaces.ts:1115](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/interfaces.ts#L1115)
+Defined in: [wasm/lib/detailed/interfaces.ts:1150](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L1150)

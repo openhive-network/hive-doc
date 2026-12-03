@@ -2,26 +2,38 @@
 
 # Type Alias: THiveRoles
 
-> **THiveRoles**: `object`
+> **THiveRoles** = `object`
 
-## Type declaration
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L13)
+
+## Properties
 
 ### active
 
-> **active**: [`HiveRoleAuthorityDefinition`](../classes/HiveRoleAuthorityDefinition)\<`"active"`\>
+> **active**: [`HiveRoleAuthorityDefinition`](../interfaces/HiveRoleAuthorityDefinition)\<`"active"`\>
+
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:14](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L14)
+
+***
 
 ### memo
 
-> **memo**: [`HiveRoleMemoKeyDefinition`](../classes/HiveRoleMemoKeyDefinition)
+> **memo**: [`HiveRoleMemoKeyDefinition`](../interfaces/HiveRoleMemoKeyDefinition)
+
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L17)
+
+***
 
 ### owner
 
-> **owner**: [`HiveRoleAuthorityDefinition`](../classes/HiveRoleAuthorityDefinition)\<`"owner"`\>
+> **owner**: [`HiveRoleAuthorityDefinition`](../interfaces/HiveRoleAuthorityDefinition)\<`"owner"`\>
+
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:15](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L15)
+
+***
 
 ### posting
 
-> **posting**: [`HiveRoleAuthorityDefinition`](../classes/HiveRoleAuthorityDefinition)\<`"posting"`\>
+> **posting**: [`HiveRoleAuthorityDefinition`](../interfaces/HiveRoleAuthorityDefinition)\<`"posting"`\>
 
-## Defined in
-
-[wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/83c99609b98a5a91268f69b4680570bf3dfaaaa0/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L13)
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L16)
