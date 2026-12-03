@@ -2,7 +2,7 @@
 
 # Interface: IFormatFunctionArguments\<TSource, TTarget\>
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:64](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/formatters/types.ts#L64)
+Defined in: [wasm/lib/detailed/formatters/types.ts:64](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/formatters/types.ts#L64)
 
 ## Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [wasm/lib/detailed/formatters/types.ts:64](https://gitlab.syncad.com
 
 > `readonly` **options**: [`DeepReadonly`](../type-aliases/DeepReadonly)\<[`IWaxFormatterOptions`](./IWaxFormatterOptions)\>
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:71](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/formatters/types.ts#L71)
+Defined in: [wasm/lib/detailed/formatters/types.ts:71](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/formatters/types.ts#L71)
 
 Formatter options
 
@@ -30,7 +30,7 @@ Formatter options
 
 > `readonly` **source**: [`DeepReadonly`](../type-aliases/DeepReadonly)\<`TSource`\>
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:79](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/formatters/types.ts#L79)
+Defined in: [wasm/lib/detailed/formatters/types.ts:79](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/formatters/types.ts#L79)
 
 Source readonly unchanged input value for parsing raw data
 
@@ -40,6 +40,6 @@ Source readonly unchanged input value for parsing raw data
 
 > **target**: `TTarget`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:86](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/formatters/types.ts#L86)
+Defined in: [wasm/lib/detailed/formatters/types.ts:86](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/formatters/types.ts#L86)
 
 Target formatter data that might have been previously changed by other formatters

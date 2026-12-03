@@ -2,7 +2,7 @@
 
 # Interface: IWaxOptions
 
-Defined in: [wasm/lib/detailed/interfaces.ts:158](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L158)
+Defined in: [wasm/lib/detailed/interfaces.ts:158](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L158)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:158](https://gitlab.syncad.com/hive
 
 > **chainId**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:117](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L117)
+Defined in: [wasm/lib/detailed/interfaces.ts:117](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L117)
 
 Chain id in hex string format
 
@@ -32,7 +32,7 @@ Chain id in hex string format
 
 > `optional` **enableLogs?**: `boolean`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:185](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L185)
+Defined in: [wasm/lib/detailed/interfaces.ts:185](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L185)
 
 Whether the WASM module may write its logs (e.g. the hive protocol `ilog` / `wlog` / `elog` messages) to the console.
 Set to false to silence all of the WASM module output.
@@ -49,7 +49,7 @@ true
 
 > `optional` **wasmLocation?**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:176](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L176)
+Defined in: [wasm/lib/detailed/interfaces.ts:176](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L176)
 
 The path to the WASM file. It can be a relative path or an absolute URL
 If not specified, the default path is used: "./build_wasm/wax.common.wasm" (may change if bundled)

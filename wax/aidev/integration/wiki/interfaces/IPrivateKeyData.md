@@ -2,7 +2,7 @@
 
 # Interface: IPrivateKeyData
 
-Defined in: [wasm/lib/detailed/interfaces.ts:188](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L188)
+Defined in: [wasm/lib/detailed/interfaces.ts:188](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L188)
 
 ## Extended by
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:188](https://gitlab.syncad.com/hive
 
 > **associatedPublicKey**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:189](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L189)
+Defined in: [wasm/lib/detailed/interfaces.ts:189](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L189)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [wasm/lib/detailed/interfaces.ts:189](https://gitlab.syncad.com/hive
 
 > **wifPrivateKey**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:190](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L190)
+Defined in: [wasm/lib/detailed/interfaces.ts:190](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L190)

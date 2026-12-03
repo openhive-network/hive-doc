@@ -2,7 +2,7 @@
 
 # Interface: IBinaryViewOutputData
 
-Defined in: [wasm/lib/detailed/interfaces.ts:58](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L58)
+Defined in: [wasm/lib/detailed/interfaces.ts:58](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L58)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:58](https://gitlab.syncad.com/hive/
 
 > **binary**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:59](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L59)
+Defined in: [wasm/lib/detailed/interfaces.ts:59](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L59)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/interfaces.ts:59](https://gitlab.syncad.com/hive/
 
 > **offsets**: [`IBinaryViewNode`](../type-aliases/IBinaryViewNode)[]
 
-Defined in: [wasm/lib/detailed/interfaces.ts:60](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/interfaces.ts#L60)
+Defined in: [wasm/lib/detailed/interfaces.ts:60](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L60)

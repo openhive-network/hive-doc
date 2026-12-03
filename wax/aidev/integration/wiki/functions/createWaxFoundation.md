@@ -4,7 +4,7 @@
 
 > **createWaxFoundation**(`options?`): `Promise`\<[`IWaxBaseInterface`](../interfaces/IWaxBaseInterface)\>
 
-Defined in: [wasm/lib/index.ts:82](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/index.ts#L82)
+Defined in: [wasm/lib/index.ts:82](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/index.ts#L82)
 
 Creates a Wax Hive base instance
 

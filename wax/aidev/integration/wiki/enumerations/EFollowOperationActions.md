@@ -2,7 +2,7 @@
 
 # Enumeration: EFollowOperationActions
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:26](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L26)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:26](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L26)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:26](https://gitl
 
 > **FOLLOW**: `"follow"`
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:27](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L27)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:27](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L27)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:27](https://gitl
 
 > **REBLOG**: `"reblog"`
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:28](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L28)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:28](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L28)

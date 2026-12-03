@@ -2,7 +2,7 @@
 
 # Enumeration: ECommentFormat
 
-Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/comment.ts#L10)
+Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/complex_operations/comment.ts#L10)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:10](https://gitlab
 
 > **HTML**: `"html"`
 
-Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/comment.ts#L11)
+Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/complex_operations/comment.ts#L11)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:11](https://gitlab
 
 > **MARKDOWN**: `"markdown"`
 
-Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/comment.ts#L12)
+Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/complex_operations/comment.ts#L12)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:12](https://gitlab
 
 > **MIXED**: `"markdown+html"`
 
-Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/ea6d015c85ba7125b4f0784dfa8cf52628a163bb/ts/wasm/lib/detailed/complex_operations/comment.ts#L13)
+Defined in: [wasm/lib/detailed/complex\_operations/comment.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/complex_operations/comment.ts#L13)
