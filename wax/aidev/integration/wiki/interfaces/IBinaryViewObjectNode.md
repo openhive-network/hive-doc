@@ -2,7 +2,7 @@
 
 # Interface: IBinaryViewObjectNode
 
-Defined in: [wasm/lib/detailed/interfaces.ts:50](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L50)
+Defined in: [wasm/lib/detailed/interfaces.ts:50](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L50)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:50](https://gitlab.syncad.com/hive/
 
 > **children**: [`IBinaryViewNode`](../type-aliases/IBinaryViewNode)[]
 
-Defined in: [wasm/lib/detailed/interfaces.ts:52](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L52)
+Defined in: [wasm/lib/detailed/interfaces.ts:52](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L52)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:52](https://gitlab.syncad.com/hive/
 
 > **key**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L33)
+Defined in: [wasm/lib/detailed/interfaces.ts:33](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L33)
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:33](https://gitlab.syncad.com/hive/
 
 > **offset**: `number`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:34](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L34)
+Defined in: [wasm/lib/detailed/interfaces.ts:34](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L34)
 
 #### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:34](https://gitlab.syncad.com/hive/
 
 > **size**: `number`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:35](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L35)
+Defined in: [wasm/lib/detailed/interfaces.ts:35](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L35)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:35](https://gitlab.syncad.com/hive/
 
 > **type**: `"object"`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:51](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L51)
+Defined in: [wasm/lib/detailed/interfaces.ts:51](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L51)
 
 ***
 
@@ -66,4 +66,4 @@ Defined in: [wasm/lib/detailed/interfaces.ts:51](https://gitlab.syncad.com/hive/
 
 > `optional` **value?**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:53](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L53)
+Defined in: [wasm/lib/detailed/interfaces.ts:53](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L53)

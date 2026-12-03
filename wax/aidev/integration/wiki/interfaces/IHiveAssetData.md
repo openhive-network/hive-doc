@@ -2,7 +2,7 @@
 
 # Interface: IHiveAssetData
 
-Defined in: [wasm/lib/detailed/interfaces.ts:581](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L581)
+Defined in: [wasm/lib/detailed/interfaces.ts:581](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L581)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:581](https://gitlab.syncad.com/hive
 
 > **amount**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:587](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L587)
+Defined in: [wasm/lib/detailed/interfaces.ts:587](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L587)
 
 Asset amount
 
@@ -26,7 +26,7 @@ Asset amount
 
 > **symbol**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:594](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L594)
+Defined in: [wasm/lib/detailed/interfaces.ts:594](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L594)
 
 Asset symbol
 

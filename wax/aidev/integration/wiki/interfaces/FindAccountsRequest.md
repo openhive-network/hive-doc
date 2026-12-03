@@ -2,7 +2,7 @@
 
 # Interface: FindAccountsRequest
 
-Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/api/database_api/find_accounts.ts#L3)
+Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/api/database_api/find_accounts.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:3](https://gi
 
 > **accounts**: `string`[]
 
-Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/api/database_api/find_accounts.ts#L4)
+Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/api/database_api/find_accounts.ts#L4)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:4](https://gi
 
 > `optional` **delayed\_votes\_active?**: `boolean`
 
-Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/api/database_api/find_accounts.ts#L5)
+Defined in: [wasm/lib/detailed/api/database\_api/find\_accounts.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/api/database_api/find_accounts.ts#L5)

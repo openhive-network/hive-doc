@@ -2,7 +2,7 @@
 
 # Interface: IWaxBaseInterface
 
-Defined in: [wasm/lib/detailed/interfaces.ts:597](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L597)
+Defined in: [wasm/lib/detailed/interfaces.ts:597](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L597)
 
 ## Extended by
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:597](https://gitlab.syncad.com/hive
 
 > `readonly` **ASSETS**: `Readonly`\<`Record`\<[`EAssetName`](../enumerations/EAssetName), [`NaiAsset`](./NaiAsset)\>\>
 
-Defined in: [wasm/lib/detailed/interfaces.ts:598](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L598)
+Defined in: [wasm/lib/detailed/interfaces.ts:598](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L598)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:598](https://gitlab.syncad.com/hive
 
 > `readonly` **chainId**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:608](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L608)
+Defined in: [wasm/lib/detailed/interfaces.ts:608](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L608)
 
 Retrieves the chain id. Defined in the Wax base / chain creator functions
 
@@ -36,7 +36,7 @@ chain id in hex string format
 
 > `readonly` **formatter**: [`IWaxExtendableFormatter`](./IWaxExtendableFormatter)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:600](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L600)
+Defined in: [wasm/lib/detailed/interfaces.ts:600](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L600)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:600](https://gitlab.syncad.com/hive
 
 > `readonly` **waxify**: (`strings`, ...`args`) => `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:601](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L601)
+Defined in: [wasm/lib/detailed/interfaces.ts:601](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L601)
 
 Formats given text based on arguments structure
 
@@ -84,7 +84,7 @@ formatter.waxify`Hello, ${"alice"}! My account value is ${naiObject}`
 
 > **get** **addressPrefix**(): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:615](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L615)
+Defined in: [wasm/lib/detailed/interfaces.ts:615](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L615)
 
 Retrieves the public key address prefix
 
@@ -102,7 +102,7 @@ public key prefix
 
 > **get** **config**(): [`IChainConfig`](./IChainConfig)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:667](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L667)
+Defined in: [wasm/lib/detailed/interfaces.ts:667](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L667)
 
 Holds the protocol configuration for the current chain
 
@@ -116,7 +116,7 @@ Holds the protocol configuration for the current chain
 
 > **calculateAccountHp**(`vests`, `totalVestingFundHive`, `totalVestingShares`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1026](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1026)
+Defined in: [wasm/lib/detailed/interfaces.ts:1026](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1026)
 
 Calculates account HP based on given vests, total vesting fund HIVE and total vesting shares
 
@@ -156,7 +156,7 @@ on any Wax WASM related error
 
 > **calculateCurrentManabarValue**(`now`, `maxMana`, `currentMana`, `lastUpdateTime`): [`IManabarData`](./IManabarData)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:998](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L998)
+Defined in: [wasm/lib/detailed/interfaces.ts:998](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L998)
 
 Calculates current manabar value for Hive account based on given arguments
 
@@ -206,7 +206,7 @@ on any Wax WASM related error
 
 > **calculateDelegableHp**(`account`, `now`, `downvotePoolPercent`, `totalVestingFundHive`, `totalVestingShares`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1041](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1041)
+Defined in: [wasm/lib/detailed/interfaces.ts:1041](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1041)
 
 Calculates HP which the account can delegate to another account, following the rules applied by the chain to the delegate_vesting_shares operation:
 own VESTS (excluding received delegations) reduced by the already delegated VESTS and the whole remaining power down,
@@ -260,7 +260,7 @@ on any Wax WASM related error
 
 > **calculateHpApr**(`headBlockNum`, `vestingRewardPercent`, `virtualSupply`, `totalVestingFundHive`): `number`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1064](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1064)
+Defined in: [wasm/lib/detailed/interfaces.ts:1064](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1064)
 
 Calculate current HP APR
 
@@ -306,7 +306,7 @@ on any Wax WASM related error
 
 > **calculateManabarFullRegenerationTime**(`now`, `maxMana`, `currentMana`, `lastUpdateTime`): `number`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1015](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1015)
+Defined in: [wasm/lib/detailed/interfaces.ts:1015](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1015)
 
 Calculates full regeneration time of the manabar value for Hive account based on given arguments
 
@@ -356,7 +356,7 @@ on any Wax WASM related error
 
 > **calculatePublicKey**(`wifPrivateKey`): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:930](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L930)
+Defined in: [wasm/lib/detailed/interfaces.ts:930](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L930)
 
 Calculates the public key from a given private key in WIF format
 
@@ -384,7 +384,7 @@ on any Wax API-related error
 
 > **calculateWitnessVotesHp**(`votes`, `totalVestingFundHive`, `totalVestingShares`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1052](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1052)
+Defined in: [wasm/lib/detailed/interfaces.ts:1052](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1052)
 
 Calculates witness votes HP based on given votes (expressed in VESTS), total vesting fund HIVE and total vesting shares
 
@@ -424,7 +424,7 @@ on any Wax WASM related error
 
 > **convertRawPrivateKeyToWif**(`rawPrivateKey`): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:938](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L938)
+Defined in: [wasm/lib/detailed/interfaces.ts:938](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L938)
 
 Allows to convert raw private key to WIF format.
 
@@ -452,7 +452,7 @@ on any Wax WASM-related error
 
 > **convertRawPublicKeyToWif**(`rawPublicKey`): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:946](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L946)
+Defined in: [wasm/lib/detailed/interfaces.ts:946](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L946)
 
 Allows to convert raw public key to WIF format.
 
@@ -480,7 +480,7 @@ on any Wax WASM-related error
 
 > **convertTransactionFromBinaryForm**(`transaction`): [`ApiTransaction`](../type-aliases/ApiTransaction)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1131](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1131)
+Defined in: [wasm/lib/detailed/interfaces.ts:1131](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1131)
 
 Converts given transaction from HF26 specific binary form to Hive API-form JSON
 
@@ -508,7 +508,7 @@ on any Wax WASM-related error
 
 > **convertTransactionToBinaryForm**(`transaction`, `stripToUnsignedTransaction?`): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1121](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1121)
+Defined in: [wasm/lib/detailed/interfaces.ts:1121](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1121)
 
 Converts given transaction from Hive API-form JSON to HF26 specific binary form
 
@@ -543,7 +543,7 @@ on any Wax WASM-related error
 
 > **createTransactionFromJson**(`transactionData`): [`ITransaction`](./ITransaction)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1082](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1082)
+Defined in: [wasm/lib/detailed/interfaces.ts:1082](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1082)
 
 Converts Hive API-form transaction in JSON form to our transaction
 
@@ -571,7 +571,7 @@ on any Wax API-related error
 
 > **createTransactionFromLegacyJson**(`transactionData`): [`ITransaction`](./ITransaction)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1093](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1093)
+Defined in: [wasm/lib/detailed/interfaces.ts:1093](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1093)
 
 Converts Hive API-form transaction in legacy JSON form to our transaction
 
@@ -599,7 +599,7 @@ on any Wax API-related error
 
 > **createTransactionFromProto**(`protoTransaction`): [`ITransaction`](./ITransaction)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1071](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1071)
+Defined in: [wasm/lib/detailed/interfaces.ts:1071](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1071)
 
 Constructs a new Transaction object with ready protobuf transaction
 
@@ -621,7 +621,7 @@ protobuf transaction
 
 > **createTransactionWithTaPoS**(`taposBlockId`, `expirationTime?`): [`ITransaction`](./ITransaction)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1110](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1110)
+Defined in: [wasm/lib/detailed/interfaces.ts:1110](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1110)
 
 Constructs a new Transaction object with given data
 
@@ -659,7 +659,7 @@ on any Wax API-related error
 
 > **decrypt**(`wallet`, `encrypted`): `Promise`\<`string`\>
 
-Defined in: [wasm/lib/detailed/interfaces.ts:981](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L981)
+Defined in: [wasm/lib/detailed/interfaces.ts:981](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L981)
 
 Decrypts given data from the encrypted string in `#encrypted` format
 
@@ -697,7 +697,7 @@ Use dedicated encryption providers, such as:
 
 > **delete**(): `void`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1137](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L1137)
+Defined in: [wasm/lib/detailed/interfaces.ts:1137](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L1137)
 
 Deletes the created wax proto_protocol instance
 
@@ -715,7 +715,7 @@ on any Wax WASM-related error
 
 > **encrypt**(`wallet`, `content`, `mainEncryptionKey`, `otherEncryptionKey?`, `nonce?`): `Promise`\<`string`\>
 
-Defined in: [wasm/lib/detailed/interfaces.ts:965](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L965)
+Defined in: [wasm/lib/detailed/interfaces.ts:965](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L965)
 
 Encrypts given data using two keys and dumps result to the encrypted string in `#encrypted` format
 
@@ -771,7 +771,7 @@ Use dedicated encryption providers, such as:
 
 > **estimateHbdInterest**(`accountHdbSeconds`, `hbdBalance`, `lastCompoundingDate`, `now`, `interestRate`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:702](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L702)
+Defined in: [wasm/lib/detailed/interfaces.ts:702](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L702)
 
 Allows to estimate HBD interest value based on given parameters
 
@@ -819,7 +819,7 @@ estimated interest value in HBD asset
 
 > **estimateHiveCollateral**(`currentMedianHistoryBase`, `currentMedianHistoryQuote`, `currentMinHistoryBase`, `currentMinHistoryQuote`, `hbdAmountToGet`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:690](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L690)
+Defined in: [wasm/lib/detailed/interfaces.ts:690](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L690)
 
 Estimate hive collateral
 
@@ -871,7 +871,7 @@ on any Wax WASM-related error
 
 > **extendConfig**(`config`): `IWaxBaseInterface`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:622](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L622)
+Defined in: [wasm/lib/detailed/interfaces.ts:622](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L622)
 
 Extends the current wax base instance with your custom options, creating a copy of the current instance with altered config.
 
@@ -893,7 +893,7 @@ configuration options to extend
 
 > **getAsset**(`nai`): [`IHiveAssetData`](./IHiveAssetData)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:675](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L675)
+Defined in: [wasm/lib/detailed/interfaces.ts:675](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L675)
 
 Retrieves asset amount and symbol from the api data
 
@@ -917,7 +917,7 @@ asset data
 
 > **getPrivateKeyFromPassword**(`account`, `role`, `password`): [`IPrivateKeyData`](./IPrivateKeyData)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:920](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L920)
+Defined in: [wasm/lib/detailed/interfaces.ts:920](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L920)
 
 Derives private key for a given role from so-called Master Password
 
@@ -957,7 +957,7 @@ on any Wax API-related error
 
 > **getPublicKeyFromSignature**(`sigDigest`, `signature`): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:895](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L895)
+Defined in: [wasm/lib/detailed/interfaces.ts:895](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L895)
 
 Retrieves the public key in wif format from the given sig digest and signature in hexadecimal format
 
@@ -991,7 +991,7 @@ on any Wax API-related error
 
 > **getVersion**(): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:662](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L662)
+Defined in: [wasm/lib/detailed/interfaces.ts:662](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L662)
 
 Retrieves the bundled package version string
 
@@ -1007,7 +1007,7 @@ application version
 
 > **hbd**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:826](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L826)
+Defined in: [wasm/lib/detailed/interfaces.ts:826](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L826)
 
 Retrieves HBD in nai form with given amount
 
@@ -1049,7 +1049,7 @@ on any Wax WASM-related error
 
 > **hbdCoins**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:732](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L732)
+Defined in: [wasm/lib/detailed/interfaces.ts:732](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L732)
 
 Retrieves HBD in nai form with given amount
 
@@ -1087,7 +1087,7 @@ on any Wax WASM-related error
 
 > **hbdSatoshis**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:777](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L777)
+Defined in: [wasm/lib/detailed/interfaces.ts:777](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L777)
 
 Retrieves HBD in nai form with given amount
 
@@ -1125,7 +1125,7 @@ on any Wax WASM-related error
 
 > **hbdToHive**(`hbd`, `base`, `quote`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:873](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L873)
+Defined in: [wasm/lib/detailed/interfaces.ts:873](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L873)
 
 Converts HBD to HIVE in nai form
 
@@ -1165,7 +1165,7 @@ on any Wax WASM-related error
 
 > **hive**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:809](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L809)
+Defined in: [wasm/lib/detailed/interfaces.ts:809](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L809)
 
 Retrieves HIVE in nai form with given amount
 
@@ -1207,7 +1207,7 @@ on any Wax WASM-related error
 
 > **hiveCoins**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:717](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L717)
+Defined in: [wasm/lib/detailed/interfaces.ts:717](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L717)
 
 Retrieves HIVE in nai form with given amount
 
@@ -1245,7 +1245,7 @@ on any Wax WASM-related error
 
 > **hiveSatoshis**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:762](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L762)
+Defined in: [wasm/lib/detailed/interfaces.ts:762](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L762)
 
 Retrieves HIVE in nai form with given amount
 
@@ -1283,7 +1283,7 @@ on any Wax WASM-related error
 
 > **hiveToHbd**(`amount`, `base`, `quote`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:883](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L883)
+Defined in: [wasm/lib/detailed/interfaces.ts:883](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L883)
 
 Converts given amount of HIVE asset to HBD (nai form)
 
@@ -1323,7 +1323,7 @@ on any Wax WASM-related error
 
 > **hpToVests**(`hive`, `totalVestingFundHive`, `totalVestingShares`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:863](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L863)
+Defined in: [wasm/lib/detailed/interfaces.ts:863](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L863)
 
 Converts HP to VESTS in nai form
 
@@ -1363,7 +1363,7 @@ on any Wax WASM-related error
 
 > **isValidAccountName**(`name`): `boolean`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:633](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L633)
+Defined in: [wasm/lib/detailed/interfaces.ts:633](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L633)
 
 Check if given account name is valid, which means it follows given rules:
 - Names must comply with RFC 1035 grammar
@@ -1390,7 +1390,7 @@ true if account name is valid, false otherwise
 
 > **operationBinaryViewMetadata**(`operation`, `isHf26Serialization?`): [`IBinaryViewOutputData`](./IBinaryViewOutputData)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:655](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L655)
+Defined in: [wasm/lib/detailed/interfaces.ts:655](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L655)
 
 Retrieves given operation binary view packed "AST" data (in same form as in the block_log)
 
@@ -1424,7 +1424,7 @@ on any Wax WASM-related error
 
 > **operationGetImpactedAccounts**(`operation`): `Set`\<`string`\>
 
-Defined in: [wasm/lib/detailed/interfaces.ts:643](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L643)
+Defined in: [wasm/lib/detailed/interfaces.ts:643](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L643)
 
 Retrieves the set of account names (not authorities!) that are impacted by a given operation.
 
@@ -1452,7 +1452,7 @@ on any Wax WASM-related error
 
 > **suggestBrainKey**(): [`IBrainKeyData`](./IBrainKeyData)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:908](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L908)
+Defined in: [wasm/lib/detailed/interfaces.ts:908](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L908)
 
 Suggests a safe brain key to use for creating your account.
 Returns a brain key and the corresponding private key and public key.
@@ -1476,7 +1476,7 @@ on any Wax API-related error
 
 > **vests**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:843](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L843)
+Defined in: [wasm/lib/detailed/interfaces.ts:843](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L843)
 
 Retrieves VESTS in nai form with given amount
 
@@ -1518,7 +1518,7 @@ on any Wax WASM-related error
 
 > **vestsCoins**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:747](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L747)
+Defined in: [wasm/lib/detailed/interfaces.ts:747](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L747)
 
 Retrieves VESTS in nai form with given amount
 
@@ -1556,7 +1556,7 @@ on any Wax WASM-related error
 
 > **vestsSatoshis**(`amount`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:792](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L792)
+Defined in: [wasm/lib/detailed/interfaces.ts:792](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L792)
 
 Retrieves VESTS in nai form with given amount
 
@@ -1594,7 +1594,7 @@ on any Wax WASM-related error
 
 > **vestsToHp**(`vests`, `totalVestingFundHive`, `totalVestingShares`): [`NaiAsset`](./NaiAsset)
 
-Defined in: [wasm/lib/detailed/interfaces.ts:853](https://gitlab.syncad.com/hive/wax/-/blob/e8fd30ffd4048306544065f861792ae0c35f24b4/ts/wasm/lib/detailed/interfaces.ts#L853)
+Defined in: [wasm/lib/detailed/interfaces.ts:853](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/interfaces.ts#L853)
 
 Converts VESTS to HP in nai form
 
