@@ -2,7 +2,7 @@
 
 # Interface: VerifyAuthorityResponse
 
-Defined in: [wasm/lib/detailed/api/database\_api/verify\_authority.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/api/database_api/verify_authority.ts#L8)
+Defined in: [wasm/lib/detailed/api/database\_api/verify\_authority.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/api/database_api/verify_authority.ts#L8)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [wasm/lib/detailed/api/database\_api/verify\_authority.ts:8](https:/
 
 > **valid**: `boolean`
 
-Defined in: [wasm/lib/detailed/api/database\_api/verify\_authority.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/api/database_api/verify_authority.ts#L9)
+Defined in: [wasm/lib/detailed/api/database\_api/verify\_authority.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/api/database_api/verify_authority.ts#L9)

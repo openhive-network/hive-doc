@@ -4,7 +4,7 @@
 
 > **calculateExpiration**(`expirationTime`, `referenceTime?`): `Date`
 
-Defined in: [wasm/lib/detailed/util/expiration\_parser.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/util/expiration_parser.ts#L21)
+Defined in: [wasm/lib/detailed/util/expiration\_parser.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/util/expiration_parser.ts#L21)
 
 ## Parameters
 

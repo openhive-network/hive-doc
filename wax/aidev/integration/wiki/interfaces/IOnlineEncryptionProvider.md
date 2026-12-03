@@ -2,7 +2,7 @@
 
 # Interface: IOnlineEncryptionProvider
 
-Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:37](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/extensions/signatures/index.ts#L37)
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:37](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/extensions/signatures/index.ts#L37)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:37](https://gitlab
 
 > **decryptData**(`buffer`): `Promise`\<`string`\>
 
-Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/extensions/signatures/index.ts#L54)
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/extensions/signatures/index.ts#L54)
 
 Decrypts data
 
@@ -34,7 +34,7 @@ The decrypted data as a string.
 
 > **encryptData**(`buffer`, `recipient`, `nonce?`): `Promise`\<`string`\>
 
-Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:46](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/extensions/signatures/index.ts#L46)
+Defined in: [wasm/lib/detailed/extensions/signatures/index.ts:46](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/extensions/signatures/index.ts#L46)
 
 Encrypts data
 

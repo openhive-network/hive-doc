@@ -4,7 +4,7 @@
 
 > **TAuthorityEntryVerificationSuccess** = `object`
 
-Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:50](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L50)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:50](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L50)
 
 Determines set of information collected when given authority path entry has been processed successfully.
 
@@ -14,7 +14,7 @@ Determines set of information collected when given authority path entry has been
 
 > **entryAccepted**: `true`
 
-Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:51](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L51)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:51](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L51)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:51](https:
 
 > **isOpenAuthority**: `boolean`
 
-Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:56](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L56)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:56](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L56)
 
 - true when authority is open
 - false when any key in the authority matched (it implies sufficient weight)

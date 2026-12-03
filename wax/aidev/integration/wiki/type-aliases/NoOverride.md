@@ -4,7 +4,7 @@
 
 > **NoOverride** = `object`
 
-Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/visitor.ts#L20)
+Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/visitor.ts#L20)
 
 ## Properties
 
@@ -12,4 +12,4 @@ Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax
 
 > **\[\_\]**: *typeof* [`_`](../variables/_)
 
-Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/be1e30fad1601e0dd4f0dc836452f6aaa1290b91/ts/wasm/lib/detailed/visitor.ts#L20)
+Defined in: [wasm/lib/detailed/visitor.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/visitor.ts#L20)
