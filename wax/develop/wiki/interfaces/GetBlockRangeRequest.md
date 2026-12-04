@@ -2,7 +2,7 @@
 
 # Interface: GetBlockRangeRequest
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L3)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:3](https://gi
 
 > **count**: `number`
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L5)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L5)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:5](https://gi
 
 > **starting\_block\_num**: `number`
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L4)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L4)

@@ -2,7 +2,7 @@
 
 # Class: UpdateProposalOperation
 
-Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:38](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/complex_operations/update_proposal.ts#L38)
+Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:38](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/complex_operations/update_proposal.ts#L38)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:38](https
 
 > **new UpdateProposalOperation**(`props`): `UpdateProposalOperation`
 
-Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:41](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/complex_operations/update_proposal.ts#L41)
+Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:41](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/complex_operations/update_proposal.ts#L41)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:41](https
 
 > **finalize**(`sink`): `Iterable`\<[`operation`](../interfaces/operation)\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:78](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/complex_operations/update_proposal.ts#L78)
+Defined in: [wasm/lib/detailed/complex\_operations/update\_proposal.ts:78](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/complex_operations/update_proposal.ts#L78)
 
 **`Internal`**
 

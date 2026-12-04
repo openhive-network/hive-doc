@@ -2,7 +2,7 @@
 
 # Interface: BroadcastTransactionRequest
 
-Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L3)
+Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transactio
 
 > **max\_block\_age**: `number`
 
-Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L5)
+Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L5)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transactio
 
 > **trx**: [`ApiTransaction`](../type-aliases/ApiTransaction)
 
-Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L4)
+Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L4)

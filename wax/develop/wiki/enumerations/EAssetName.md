@@ -2,7 +2,7 @@
 
 # Enumeration: EAssetName
 
-Defined in: [wasm/lib/detailed/base\_api.ts:28](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/base_api.ts#L28)
+Defined in: [wasm/lib/detailed/base\_api.ts:28](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/base_api.ts#L28)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/base\_api.ts:28](https://gitlab.syncad.com/hive/w
 
 > **HBD**: `"HBD"`
 
-Defined in: [wasm/lib/detailed/base\_api.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/base_api.ts#L30)
+Defined in: [wasm/lib/detailed/base\_api.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/base_api.ts#L30)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/base\_api.ts:30](https://gitlab.syncad.com/hive/w
 
 > **HIVE**: `"HIVE"`
 
-Defined in: [wasm/lib/detailed/base\_api.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/base_api.ts#L29)
+Defined in: [wasm/lib/detailed/base\_api.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/base_api.ts#L29)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [wasm/lib/detailed/base\_api.ts:29](https://gitlab.syncad.com/hive/w
 
 > **VESTS**: `"VESTS"`
 
-Defined in: [wasm/lib/detailed/base\_api.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/base_api.ts#L31)
+Defined in: [wasm/lib/detailed/base\_api.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/base_api.ts#L31)

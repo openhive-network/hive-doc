@@ -2,7 +2,7 @@
 
 # Enumeration: TTransactionPackType
 
-Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/index.ts#L7)
+Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/index.ts#L7)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/h
 
 > **HF\_26**: `"hf26"`
 
-Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/index.ts#L7)
+Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/index.ts#L7)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/h
 
 > **LEGACY**: `"legacy"`
 
-Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/index.ts#L7)
+Defined in: [wasm/lib/detailed/api/types/index.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/index.ts#L7)

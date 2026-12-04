@@ -2,7 +2,7 @@
 
 # Interface: IDetailedResponseData\<T\>
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/util/request_helper.ts#L8)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/request_helper.ts#L8)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:8](https://gitlab.syncad.
 
 > **end**: `number`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/util/request_helper.ts#L10)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/request_helper.ts#L10)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:10](https://gitlab.syncad
 
 > **headers**: `Headers`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/util/request_helper.ts#L12)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/request_helper.ts#L12)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:12](https://gitlab.syncad
 
 > **response**: `T`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/util/request_helper.ts#L13)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/request_helper.ts#L13)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:13](https://gitlab.syncad
 
 > **start**: `number`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/util/request_helper.ts#L9)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/request_helper.ts#L9)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:9](https://gitlab.syncad.
 
 > **status**: `number`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/util/request_helper.ts#L11)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/request_helper.ts#L11)

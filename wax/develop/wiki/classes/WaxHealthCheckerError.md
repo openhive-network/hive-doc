@@ -2,7 +2,7 @@
 
 # Class: WaxHealthCheckerError
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L5)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/healthchecker/errors.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/healthchecker/errors.ts:5](https://gitlab.syncad.
 
 > **new WaxHealthCheckerError**(`cause`, `apiEndpoint`, `apiUrl?`): `WaxHealthCheckerError`
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L6)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/healthchecker/errors.ts#L6)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [wasm/lib/detailed/healthchecker/errors.ts:6](https://gitlab.syncad.
 
 > `readonly` **apiEndpoint**: [`IHiveEndpoint`](../interfaces/IHiveEndpoint)
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L8)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/healthchecker/errors.ts#L8)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [wasm/lib/detailed/healthchecker/errors.ts:8](https://gitlab.syncad.
 
 > `readonly` `optional` **apiUrl?**: `string`
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L9)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/healthchecker/errors.ts#L9)
 
 ***
 

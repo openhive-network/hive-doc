@@ -2,7 +2,7 @@
 
 # Enumeration: EEncryptionType
 
-Defined in: [wasm/lib/detailed/encryption\_visitor.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/encryption_visitor.ts#L6)
+Defined in: [wasm/lib/detailed/encryption\_visitor.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/encryption_visitor.ts#L6)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/encryption\_visitor.ts:6](https://gitlab.syncad.c
 
 > **DECRYPT**: `1`
 
-Defined in: [wasm/lib/detailed/encryption\_visitor.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/encryption_visitor.ts#L8)
+Defined in: [wasm/lib/detailed/encryption\_visitor.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/encryption_visitor.ts#L8)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/encryption\_visitor.ts:8](https://gitlab.syncad.c
 
 > **ENCRYPT**: `0`
 
-Defined in: [wasm/lib/detailed/encryption\_visitor.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/encryption_visitor.ts#L7)
+Defined in: [wasm/lib/detailed/encryption\_visitor.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/encryption_visitor.ts#L7)
