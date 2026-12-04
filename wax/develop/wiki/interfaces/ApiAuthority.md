@@ -2,7 +2,7 @@
 
 # Interface: ApiAuthority
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/api/types/account.ts#L19)
+Defined in: [wasm/lib/detailed/api/types/account.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/account.ts#L19)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:19](https://gitlab.syncad.co
 
 > **account\_auths**: [`ApiAccountAuth`](./ApiAccountAuth)[]
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/api/types/account.ts#L21)
+Defined in: [wasm/lib/detailed/api/types/account.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/account.ts#L21)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:21](https://gitlab.syncad.co
 
 > **key\_auths**: [`ApiKeyAuth`](./ApiKeyAuth)[]
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/api/types/account.ts#L22)
+Defined in: [wasm/lib/detailed/api/types/account.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/account.ts#L22)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:22](https://gitlab.syncad.co
 
 > **weight\_threshold**: `number`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/api/types/account.ts#L20)
+Defined in: [wasm/lib/detailed/api/types/account.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/api/types/account.ts#L20)

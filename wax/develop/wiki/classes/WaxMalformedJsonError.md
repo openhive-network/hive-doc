@@ -2,7 +2,7 @@
 
 # Class: WaxMalformedJsonError\<T\>
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:38](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/healthchecker/errors.ts#L38)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:38](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L38)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [wasm/lib/detailed/healthchecker/errors.ts:38](https://gitlab.syncad
 
 > **new WaxMalformedJsonError**\<`T`\>(`request`, `response`): `WaxMalformedJsonError`\<`T`\>
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:39](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/healthchecker/errors.ts#L39)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:39](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L39)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: node\_modules/.pnpm/typescript@6.0.3/node\_modules/typescript/lib/li
 
 > `readonly` **request**: [`IRequestOptions`](../interfaces/IRequestOptions)
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/healthchecker/errors.ts#L29)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L29)
 
 #### Inherited from
 
@@ -94,7 +94,7 @@ Defined in: [wasm/lib/detailed/healthchecker/errors.ts:29](https://gitlab.syncad
 
 > `readonly` **response**: `Partial`\<[`IDetailedResponseData`](../interfaces/IDetailedResponseData)\<`T`\>\>
 
-Defined in: [wasm/lib/detailed/healthchecker/errors.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/3ba000dde974a610d4e361db1e048958e2594207/ts/wasm/lib/detailed/healthchecker/errors.ts#L30)
+Defined in: [wasm/lib/detailed/healthchecker/errors.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/cf46e6d2ebe9d731b70ec6e48b243ee75890fbf4/ts/wasm/lib/detailed/healthchecker/errors.ts#L30)
 
 #### Inherited from
 
