@@ -4,4 +4,4 @@
 
 > **THiveEndpointData** = [`IHiveEndpointDataDown`](../interfaces/IHiveEndpointDataDown) \| [`IHiveEndpointDataUp`](../interfaces/IHiveEndpointDataUp)
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:76](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L76)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:76](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L76)

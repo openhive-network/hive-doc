@@ -2,7 +2,7 @@
 
 # Enumeration: EFollowBlogAction
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L20)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L20)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:20](https://gitl
 
 > **BOTH**: `2`
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:23](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L23)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:23](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L23)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:23](https://gitl
 
 > **FOLLOW\_BLOG**: `0`
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L21)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L21)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:21](https://gitl
 
 > **MUTE\_BLOG**: `1`
 
-Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L22)
+Defined in: [wasm/lib/detailed/hive\_apps\_operations/follow.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/hive_apps_operations/follow.ts#L22)

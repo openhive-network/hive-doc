@@ -2,7 +2,7 @@
 
 # Enumeration: EChainApiType
 
-Defined in: [wasm/lib/detailed/chain\_api.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/chain_api.ts#L29)
+Defined in: [wasm/lib/detailed/chain\_api.ts:29](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/chain_api.ts#L29)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/chain\_api.ts:29](https://gitlab.syncad.com/hive/
 
 > **JSON\_RPC**: `"json_rpc"`
 
-Defined in: [wasm/lib/detailed/chain\_api.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/chain_api.ts#L30)
+Defined in: [wasm/lib/detailed/chain\_api.ts:30](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/chain_api.ts#L30)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/chain\_api.ts:30](https://gitlab.syncad.com/hive/
 
 > **REST**: `"rest"`
 
-Defined in: [wasm/lib/detailed/chain\_api.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/2d4884d700568fc50f58ae6b12e6e5ec7bef44a9/ts/wasm/lib/detailed/chain_api.ts#L31)
+Defined in: [wasm/lib/detailed/chain\_api.ts:31](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/chain_api.ts#L31)
