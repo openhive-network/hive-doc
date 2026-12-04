@@ -2,7 +2,7 @@
 
 # Interface: IHiveHPAssetDetailedBalance
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L23)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L23)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:23](https://g
 
 > **delegated**: `asset`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L24)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L24)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:24](https://g
 
 > **liquid**: `asset`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L5)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L5)
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:5](https://gi
 
 > **poweringDown**: `asset`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:26](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L26)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:26](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L26)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:26](https://g
 
 > **received**: `asset`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:25](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L25)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:25](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L25)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:25](https://g
 
 > **total**: `asset`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L7)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L7)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:7](https://gi
 
 > **unclaimed**: `asset`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L6)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L6)
 
 #### Inherited from
 

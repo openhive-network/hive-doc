@@ -2,7 +2,7 @@
 
 # Interface: ICommentProviderData\<TAccounts\>
 
-Defined in: [src/chain-observers/providers/blog-content-provider.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/blog-content-provider.ts#L29)
+Defined in: [src/chain-observers/providers/blog-content-provider.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/blog-content-provider.ts#L29)
 
 ## Type Parameters
 
@@ -16,4 +16,4 @@ Defined in: [src/chain-observers/providers/blog-content-provider.ts:29](https://
 
 > **comments**: `Partial`\<[`TBlogContentProvided`](../type-aliases/TBlogContentProvided)\<`TAccounts`\>\>
 
-Defined in: [src/chain-observers/providers/blog-content-provider.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/blog-content-provider.ts#L30)
+Defined in: [src/chain-observers/providers/blog-content-provider.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/blog-content-provider.ts#L30)

@@ -2,7 +2,7 @@
 
 # Interface: IWorkerBeeConstructor
 
-Defined in: [src/interfaces.ts:226](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L226)
+Defined in: [src/interfaces.ts:226](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/interfaces.ts#L226)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [src/interfaces.ts:226](https://gitlab.syncad.com/hive/workerbee/-/b
 
 > **new IWorkerBeeConstructor**(`chain`): [`IWorkerBee`](./IWorkerBee)
 
-Defined in: [src/interfaces.ts:234](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/interfaces.ts#L234)
+Defined in: [src/interfaces.ts:234](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/interfaces.ts#L234)
 
 Constructs new WorkerBee bot object
 

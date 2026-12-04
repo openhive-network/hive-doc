@@ -2,7 +2,7 @@
 
 # Interface: IMaxManabarData
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L15)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L15)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:15](https://g
 
 > **currentMana**: `bigint`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L11)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L11)
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:11](https://g
 
 > **lastUpdateTime**: `Date`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L12)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L12)
 
 #### Inherited from
 
@@ -42,4 +42,4 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:12](https://g
 
 > **max**: `bigint`
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L16)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L16)

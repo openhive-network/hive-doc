@@ -2,7 +2,7 @@
 
 # Interface: IWitness
 
-Defined in: [src/chain-observers/classifiers/witness-classifier.ts:3](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/witness-classifier.ts#L3)
+Defined in: [src/chain-observers/classifiers/witness-classifier.ts:3](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/witness-classifier.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/chain-observers/classifiers/witness-classifier.ts:3](https://gi
 
 > **lastConfirmedBlockNum**: `number`
 
-Defined in: [src/chain-observers/classifiers/witness-classifier.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/witness-classifier.ts#L7)
+Defined in: [src/chain-observers/classifiers/witness-classifier.ts:7](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/witness-classifier.ts#L7)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/chain-observers/classifiers/witness-classifier.ts:7](https://gi
 
 > **owner**: `string`
 
-Defined in: [src/chain-observers/classifiers/witness-classifier.ts:4](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/witness-classifier.ts#L4)
+Defined in: [src/chain-observers/classifiers/witness-classifier.ts:4](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/witness-classifier.ts#L4)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/chain-observers/classifiers/witness-classifier.ts:4](https://gi
 
 > **runningVersion**: `string`
 
-Defined in: [src/chain-observers/classifiers/witness-classifier.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/witness-classifier.ts#L5)
+Defined in: [src/chain-observers/classifiers/witness-classifier.ts:5](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/witness-classifier.ts#L5)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/chain-observers/classifiers/witness-classifier.ts:5](https://gi
 
 > **totalMissedBlocks**: `number`
 
-Defined in: [src/chain-observers/classifiers/witness-classifier.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/witness-classifier.ts#L6)
+Defined in: [src/chain-observers/classifiers/witness-classifier.ts:6](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/witness-classifier.ts#L6)

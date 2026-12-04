@@ -2,7 +2,7 @@
 
 # Interface: IInternalMarketCancelOperation
 
-Defined in: [src/chain-observers/providers/internal-market-provider.ts:13](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/internal-market-provider.ts#L13)
+Defined in: [src/chain-observers/providers/internal-market-provider.ts:13](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/internal-market-provider.ts#L13)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [src/chain-observers/providers/internal-market-provider.ts:13](https
 
 > **cancel**: `true`
 
-Defined in: [src/chain-observers/providers/internal-market-provider.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/internal-market-provider.ts#L14)
+Defined in: [src/chain-observers/providers/internal-market-provider.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/internal-market-provider.ts#L14)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/chain-observers/providers/internal-market-provider.ts:14](https
 
 > **orderId**: `number`
 
-Defined in: [src/chain-observers/providers/internal-market-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/internal-market-provider.ts#L10)
+Defined in: [src/chain-observers/providers/internal-market-provider.ts:10](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/internal-market-provider.ts#L10)
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: [src/chain-observers/providers/internal-market-provider.ts:10](https
 
 > **owner**: `string`
 
-Defined in: [src/chain-observers/providers/internal-market-provider.ts:9](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/internal-market-provider.ts#L9)
+Defined in: [src/chain-observers/providers/internal-market-provider.ts:9](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/internal-market-provider.ts#L9)
 
 #### Inherited from
 

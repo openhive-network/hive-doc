@@ -2,7 +2,7 @@
 
 # Interface: IAccountBalance
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L29)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L29)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:29](https://g
 
 > **HBD**: [`IHiveAssetWithSavingsDetailedBalance`](./IHiveAssetWithSavingsDetailedBalance)
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L30)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L30)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:30](https://g
 
 > **HIVE**: [`IHiveAssetWithSavingsDetailedBalance`](./IHiveAssetWithSavingsDetailedBalance)
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:31](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L31)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:31](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L31)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [src/chain-observers/classifiers/account-classifier.ts:31](https://g
 
 > **HP**: [`IHiveHPAssetDetailedBalance`](./IHiveHPAssetDetailedBalance)
 
-Defined in: [src/chain-observers/classifiers/account-classifier.ts:32](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/account-classifier.ts#L32)
+Defined in: [src/chain-observers/classifiers/account-classifier.ts:32](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/account-classifier.ts#L32)

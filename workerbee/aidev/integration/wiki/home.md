@@ -304,7 +304,7 @@ You can check the full list of available categories in the [docs/predefined_filt
 
 ## 📖 API Reference
 
-For a detailed API definition, please see our [Wiki](https://gitlab.syncad.com/hive/workerbee/-/wikis/home).
+For a detailed API definition, please see our [API reference](https://workerbee-hive-01269bc295f2937b526010b969f7d6a938418782cc36abda.pages.syncad.com/).
 
 ## 🛠️ Development and Testing
 

@@ -2,7 +2,7 @@
 
 # Interface: CustomOperationProvider\<TOperationId\>
 
-Defined in: [src/chain-observers/providers/custom-operation-provider.ts:19](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/custom-operation-provider.ts#L19)
+Defined in: [src/chain-observers/providers/custom-operation-provider.ts:19](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/custom-operation-provider.ts#L19)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [src/chain-observers/providers/custom-operation-provider.ts:19](http
 
 > `readonly` **ids**: `Set`\<`string`\>
 
-Defined in: [src/chain-observers/providers/custom-operation-provider.ts:22](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/custom-operation-provider.ts#L22)
+Defined in: [src/chain-observers/providers/custom-operation-provider.ts:22](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/custom-operation-provider.ts#L22)
 
 ## Methods
 
@@ -28,7 +28,7 @@ Defined in: [src/chain-observers/providers/custom-operation-provider.ts:22](http
 
 > **provide**(`data`): `Promise`\<[`ICustomOperationProviderData`](./ICustomOperationProviderData)\<`TOperationId`\>\>
 
-Defined in: [src/chain-observers/providers/custom-operation-provider.ts:33](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/custom-operation-provider.ts#L33)
+Defined in: [src/chain-observers/providers/custom-operation-provider.ts:33](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/custom-operation-provider.ts#L33)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/chain-observers/providers/custom-operation-provider.ts:33](http
 
 > **pushOptions**(`options`): `void`
 
-Defined in: [src/chain-observers/providers/custom-operation-provider.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/custom-operation-provider.ts#L24)
+Defined in: [src/chain-observers/providers/custom-operation-provider.ts:24](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/custom-operation-provider.ts#L24)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [src/chain-observers/providers/custom-operation-provider.ts:24](http
 
 > **usedContexts**(): `TRegisterEvaluationContext`[]
 
-Defined in: [src/chain-observers/providers/custom-operation-provider.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/custom-operation-provider.ts#L29)
+Defined in: [src/chain-observers/providers/custom-operation-provider.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/custom-operation-provider.ts#L29)
 
 #### Returns
 

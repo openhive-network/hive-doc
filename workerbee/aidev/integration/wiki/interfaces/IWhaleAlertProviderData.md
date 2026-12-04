@@ -2,7 +2,7 @@
 
 # Interface: IWhaleAlertProviderData
 
-Defined in: [src/chain-observers/providers/whale-alert-provider.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/whale-alert-provider.ts#L15)
+Defined in: [src/chain-observers/providers/whale-alert-provider.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/whale-alert-provider.ts#L15)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [src/chain-observers/providers/whale-alert-provider.ts:15](https://g
 
 > **whaleOperations**: [`WorkerBeeIterable`](../classes/WorkerBeeIterable)\<[`IOperationTransactionPair`](./IOperationTransactionPair)\<[`IWhaleAlertMetadata`](./IWhaleAlertMetadata)\>\>
 
-Defined in: [src/chain-observers/providers/whale-alert-provider.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/whale-alert-provider.ts#L16)
+Defined in: [src/chain-observers/providers/whale-alert-provider.ts:16](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/whale-alert-provider.ts#L16)

@@ -2,7 +2,7 @@
 
 # Interface: ITransactionProviderData\<TIdOfTx\>
 
-Defined in: [src/chain-observers/providers/transaction-provider.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/transaction-provider.ts#L11)
+Defined in: [src/chain-observers/providers/transaction-provider.ts:11](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/transaction-provider.ts#L11)
 
 ## Type Parameters
 
@@ -16,4 +16,4 @@ Defined in: [src/chain-observers/providers/transaction-provider.ts:11](https://g
 
 > **transactions**: `Partial`\<[`TTransactionProvider`](../type-aliases/TTransactionProvider)\<`TIdOfTx`\>\>
 
-Defined in: [src/chain-observers/providers/transaction-provider.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/transaction-provider.ts#L12)
+Defined in: [src/chain-observers/providers/transaction-provider.ts:12](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/transaction-provider.ts#L12)

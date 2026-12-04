@@ -2,7 +2,7 @@
 
 # Interface: NewAccountProvider
 
-Defined in: [src/chain-observers/providers/new-account-provider.ts:22](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L22)
+Defined in: [src/chain-observers/providers/new-account-provider.ts:22](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/new-account-provider.ts#L22)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [src/chain-observers/providers/new-account-provider.ts:22](https://g
 
 > **provide**(`data`): `Promise`\<[`INewAccountProviderData`](./INewAccountProviderData)\>
 
-Defined in: [src/chain-observers/providers/new-account-provider.ts:27](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L27)
+Defined in: [src/chain-observers/providers/new-account-provider.ts:27](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/new-account-provider.ts#L27)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/chain-observers/providers/new-account-provider.ts:27](https://g
 
 > `optional` **pushOptions**(`options`): `void`
 
-Defined in: [src/chain-observers/providers/provider-base.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/provider-base.ts#L15)
+Defined in: [src/chain-observers/providers/provider-base.ts:15](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/provider-base.ts#L15)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [src/chain-observers/providers/provider-base.ts:15](https://gitlab.s
 
 > **usedContexts**(): `TRegisterEvaluationContext`[]
 
-Defined in: [src/chain-observers/providers/new-account-provider.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/new-account-provider.ts#L23)
+Defined in: [src/chain-observers/providers/new-account-provider.ts:23](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/new-account-provider.ts#L23)
 
 #### Returns
 

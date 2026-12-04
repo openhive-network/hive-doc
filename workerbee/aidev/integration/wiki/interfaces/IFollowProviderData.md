@@ -2,7 +2,7 @@
 
 # Interface: IFollowProviderData\<TAccounts\>
 
-Defined in: [src/chain-observers/providers/follow-provider.ts:17](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/follow-provider.ts#L17)
+Defined in: [src/chain-observers/providers/follow-provider.ts:17](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/follow-provider.ts#L17)
 
 ## Type Parameters
 
@@ -16,4 +16,4 @@ Defined in: [src/chain-observers/providers/follow-provider.ts:17](https://gitlab
 
 > **follows**: `Partial`\<[`TFollowProvided`](../type-aliases/TFollowProvided)\<`TAccounts`\>\>
 
-Defined in: [src/chain-observers/providers/follow-provider.ts:18](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/providers/follow-provider.ts#L18)
+Defined in: [src/chain-observers/providers/follow-provider.ts:18](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/providers/follow-provider.ts#L18)

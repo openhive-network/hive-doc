@@ -2,7 +2,7 @@
 
 # Class: CollectorClassifierBase\<TStore, TGetResult, TQueryResult, TQueryOptions, TOptions\>
 
-Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L14)
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/collector-classifier-base.ts#L14)
 
 ## Extended by
 
@@ -58,7 +58,7 @@ Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:14](ht
 
 > **getType**: `TGetResult`
 
-Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:26](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L26)
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:26](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/collector-classifier-base.ts#L26)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:26](ht
 
 > **optionsType**: `TOptions`
 
-Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L29)
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:29](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/collector-classifier-base.ts#L29)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:29](ht
 
 > **queryOptionsType**: `TQueryOptions`
 
-Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:28](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L28)
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:28](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/collector-classifier-base.ts#L28)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:28](ht
 
 > **queryType**: `TQueryResult`
 
-Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:27](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L27)
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:27](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/collector-classifier-base.ts#L27)
 
 ***
 
@@ -90,4 +90,4 @@ Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:27](ht
 
 > **storeType**: `TStore`
 
-Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/53df727feab12fc315dc1f536ddee48e00b3718d/src/chain-observers/classifiers/collector-classifier-base.ts#L30)
+Defined in: [src/chain-observers/classifiers/collector-classifier-base.ts:30](https://gitlab.syncad.com/hive/workerbee/-/blob/77a1424d1c554302f221a836df596718055fb05d/src/chain-observers/classifiers/collector-classifier-base.ts#L30)
