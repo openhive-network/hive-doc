@@ -4,7 +4,7 @@
 
 > **WaxFormattable**(`options?`): [`TWaxFormatterDecorator`](../type-aliases/TWaxFormatterDecorator)
 
-Defined in: [wasm/lib/detailed/decorators/formatters.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/decorators/formatters.ts#L54)
+Defined in: [wasm/lib/detailed/decorators/formatters.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/decorators/formatters.ts#L54)
 
 When used on method, marks that this method is intended to be used for wax formatting with given property matching.
 When no options provided, method name is used for property matching

@@ -2,7 +2,7 @@
 
 # Interface: FindRcAccountsRequest
 
-Defined in: [wasm/lib/detailed/api/rc\_api/find\_rc\_accounts.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/api/rc_api/find_rc_accounts.ts#L3)
+Defined in: [wasm/lib/detailed/api/rc\_api/find\_rc\_accounts.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/rc_api/find_rc_accounts.ts#L3)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [wasm/lib/detailed/api/rc\_api/find\_rc\_accounts.ts:3](https://gitl
 
 > **accounts**: `string`[]
 
-Defined in: [wasm/lib/detailed/api/rc\_api/find\_rc\_accounts.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/api/rc_api/find_rc_accounts.ts#L4)
+Defined in: [wasm/lib/detailed/api/rc\_api/find\_rc\_accounts.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/rc_api/find_rc_accounts.ts#L4)

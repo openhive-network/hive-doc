@@ -4,7 +4,7 @@
 
 > **DeepReadonlyObject**\<`T`\> = `{ readonly [P in keyof T]: DeepReadonly<T[P]> }`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/formatters/types.ts#L17)
+Defined in: [wasm/lib/detailed/formatters/types.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/formatters/types.ts#L17)
 
 ## Type Parameters
 

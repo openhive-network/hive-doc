@@ -2,7 +2,7 @@
 
 # Interface: ISignatureTransaction
 
-Defined in: [wasm/lib/detailed/interfaces.ts:199](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L199)
+Defined in: [wasm/lib/detailed/interfaces.ts:199](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L199)
 
 ## Extended by
 
@@ -16,7 +16,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:199](https://gitlab.syncad.com/hive
 
 > **get** **sigDigest**(): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:207](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L207)
+Defined in: [wasm/lib/detailed/interfaces.ts:207](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L207)
 
 Generates digest of the transaction for signing (HF26 serialization form is used).
 
@@ -34,7 +34,7 @@ on any Wax API-related error
 
 > **addSignature**(`signature`): `this`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:224](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L224)
+Defined in: [wasm/lib/detailed/interfaces.ts:224](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L224)
 
 Adds your signature to the internal signatures array inside underlying transaction.
 
@@ -67,7 +67,7 @@ If you do not have a signature, create one using dedicated signature providers, 
 
 > **isSigned**(): `boolean`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:265](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L265)
+Defined in: [wasm/lib/detailed/interfaces.ts:265](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L265)
 
 Checks if underlying transaction has been already signed at least one time (after ITransaction.sign)
 
@@ -83,7 +83,7 @@ either true or false based on the signatures amount
 
 > `optional` **performOperationEncryption**(`provider`): `Promise`\<`void`\>
 
-Defined in: [wasm/lib/detailed/interfaces.ts:274](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L274)
+Defined in: [wasm/lib/detailed/interfaces.ts:274](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L274)
 
 **`Internal`**
 
@@ -109,7 +109,7 @@ If you are implementing your transaction class and do not have operations to enc
 
 > **toApi**(): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:258](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L258)
+Defined in: [wasm/lib/detailed/interfaces.ts:258](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L258)
 
 Converts the created transaction into the Hive API-form string
 
@@ -133,7 +133,7 @@ on any Wax API-related error
 
 > **toLegacyApi**(): `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:247](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/interfaces.ts#L247)
+Defined in: [wasm/lib/detailed/interfaces.ts:247](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L247)
 
 Converts the created transaction into the Hive API-legacy form JSON string.
 

@@ -2,7 +2,7 @@
 
 # Class: RecurrentTransferRemovalOperation
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:117](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L117)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:117](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L117)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:117](h
 
 > **new RecurrentTransferRemovalOperation**(`data`): `RecurrentTransferRemovalOperation`
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:135](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L135)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:135](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L135)
 
 Removes a recurrent transfer in the currency Hive or HBD.
 Since HF 28, if user has more than one recurrent transfer to the same receiver
@@ -42,7 +42,7 @@ When invoking this operation, the virtual operation fill_recurrent_transfer_oper
 
 > `protected` `readonly` **recurrentTransfer**: [`recurrent_transfer`](../interfaces/recurrent_transfer)
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:59](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L59)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:59](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L59)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:59](ht
 
 > **finalize**(`sink`): `Iterable`\<[`operation`](../interfaces/operation)\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:121](https://gitlab.syncad.com/hive/wax/-/blob/36c4a1e6ba90b1bb07615cc71acd97c3b807a804/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L121)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:121](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L121)
 
 **`Internal`**
 
