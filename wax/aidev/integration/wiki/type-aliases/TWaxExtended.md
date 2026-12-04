@@ -4,7 +4,7 @@
 
 > **TWaxExtended**\<`YourApi`, `PreviousCHain`\> = `PreviousCHain` & `object`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1238](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L1238)
+Defined in: [wasm/lib/detailed/interfaces.ts:1238](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/interfaces.ts#L1238)
 
 ## Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **YourApiData**\<`YourTypes`\> = `{ readonly [P in keyof YourTypes]: YourTypes[P] extends object ? YourTypes[P] extends { params: infer ParamsType; responseArray: boolean; result: infer ResultType } ? (ParamsType extends undefined ? (...) : (params: ...) => ...) & { endpointUrl: any } & Omit<YourApiData<(...)>, keyof (...)> : YourTypes[P] extends { params: infer ParamsType; result: infer ResultType } ? (...) & { endpointUrl: any } & (...) : YourApiData<(...)> & { endpointUrl: any } : never }` & `object`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1160](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/interfaces.ts#L1160)
+Defined in: [wasm/lib/detailed/interfaces.ts:1160](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/interfaces.ts#L1160)
 
 **`Internal`**
 

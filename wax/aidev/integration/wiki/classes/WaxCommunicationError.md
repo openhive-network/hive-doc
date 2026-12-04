@@ -2,7 +2,7 @@
 
 # Class: WaxCommunicationError
 
-Defined in: [wasm/lib/detailed/errors.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/errors.ts#L16)
+Defined in: [wasm/lib/detailed/errors.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/errors.ts#L16)
 
 Raised when a transport-level error occurs (timeout, connection refused, DNS failure, etc.).
 
@@ -16,7 +16,7 @@ Raised when a transport-level error occurs (timeout, connection refused, DNS fai
 
 > **new WaxCommunicationError**(`message?`, `source?`): `WaxCommunicationError`
 
-Defined in: [wasm/lib/detailed/errors.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/errors.ts#L17)
+Defined in: [wasm/lib/detailed/errors.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/errors.ts#L17)
 
 #### Parameters
 

@@ -2,7 +2,7 @@
 
 # Interface: ApiManabar
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:25](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/account.ts#L25)
+Defined in: [wasm/lib/detailed/api/types/account.ts:25](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/account.ts#L25)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:25](https://gitlab.syncad.co
 
 > **current\_mana**: `string` \| `number`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:26](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/account.ts#L26)
+Defined in: [wasm/lib/detailed/api/types/account.ts:26](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/account.ts#L26)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:26](https://gitlab.syncad.co
 
 > **last\_update\_time**: `number`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:27](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/account.ts#L27)
+Defined in: [wasm/lib/detailed/api/types/account.ts:27](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/account.ts#L27)

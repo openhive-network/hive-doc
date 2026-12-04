@@ -2,7 +2,7 @@
 
 # Interface: FindWitnessesRequest
 
-Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/database_api/find_witnesses.ts#L3)
+Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/database_api/find_witnesses.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:3](https://g
 
 > **delayed\_votes\_active**: `boolean`
 
-Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/database_api/find_witnesses.ts#L5)
+Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/database_api/find_witnesses.ts#L5)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:5](https://g
 
 > **owners**: `string`[]
 
-Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/database_api/find_witnesses.ts#L4)
+Defined in: [wasm/lib/detailed/api/database\_api/find\_witnesses.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/database_api/find_witnesses.ts#L4)

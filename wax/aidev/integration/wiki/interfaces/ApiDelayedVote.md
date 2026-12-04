@@ -2,7 +2,7 @@
 
 # Interface: ApiDelayedVote
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:14](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/account.ts#L14)
+Defined in: [wasm/lib/detailed/api/types/account.ts:14](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/account.ts#L14)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:14](https://gitlab.syncad.co
 
 > **time**: `string`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:15](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/account.ts#L15)
+Defined in: [wasm/lib/detailed/api/types/account.ts:15](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/account.ts#L15)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:15](https://gitlab.syncad.co
 
 > **val**: `string` \| `number`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/account.ts#L16)
+Defined in: [wasm/lib/detailed/api/types/account.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/account.ts#L16)

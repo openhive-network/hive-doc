@@ -2,7 +2,7 @@
 
 # Interface: ApiBlockHeader
 
-Defined in: [wasm/lib/detailed/api/types/block.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/block.ts#L3)
+Defined in: [wasm/lib/detailed/api/types/block.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/block.ts#L3)
 
 ## Extended by
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/api/types/block.ts:3](https://gitlab.syncad.com/h
 
 > **extensions**: `object`[]
 
-Defined in: [wasm/lib/detailed/api/types/block.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/block.ts#L8)
+Defined in: [wasm/lib/detailed/api/types/block.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/block.ts#L8)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [wasm/lib/detailed/api/types/block.ts:8](https://gitlab.syncad.com/h
 
 > **previous**: `string`
 
-Defined in: [wasm/lib/detailed/api/types/block.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/block.ts#L4)
+Defined in: [wasm/lib/detailed/api/types/block.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/block.ts#L4)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [wasm/lib/detailed/api/types/block.ts:4](https://gitlab.syncad.com/h
 
 > **timestamp**: `string`
 
-Defined in: [wasm/lib/detailed/api/types/block.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/block.ts#L5)
+Defined in: [wasm/lib/detailed/api/types/block.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/block.ts#L5)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [wasm/lib/detailed/api/types/block.ts:5](https://gitlab.syncad.com/h
 
 > **transaction\_merkle\_root**: `string`
 
-Defined in: [wasm/lib/detailed/api/types/block.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/block.ts#L7)
+Defined in: [wasm/lib/detailed/api/types/block.ts:7](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/block.ts#L7)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [wasm/lib/detailed/api/types/block.ts:7](https://gitlab.syncad.com/h
 
 > **witness**: `string`
 
-Defined in: [wasm/lib/detailed/api/types/block.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/578539f518aad91f7b1fd5ee7d981e9479a3826c/ts/wasm/lib/detailed/api/types/block.ts#L6)
+Defined in: [wasm/lib/detailed/api/types/block.ts:6](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/types/block.ts#L6)
