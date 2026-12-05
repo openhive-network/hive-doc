@@ -2,7 +2,7 @@
 
 # Interface: IScoredEndpointDown
 
-Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L22)
+Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L22)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:22](https://gitlab
 
 > **endpointUrl**: `string`
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:65](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L65)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:65](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L65)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:65](https://gitlab.sync
 
 > **lastErrorReason**: [`TErrorReason`](../type-aliases/TErrorReason)
 
-Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:25](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L25)
+Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:25](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L25)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:25](https://gitlab
 
 > **score**: `0`
 
-Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:23](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L23)
+Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:23](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L23)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:23](https://gitlab
 
 > **up**: `false`
 
-Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:24](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L24)
+Defined in: [wasm/lib/detailed/healthchecker/healthchecker.ts:24](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/healthchecker.ts#L24)

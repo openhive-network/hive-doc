@@ -2,7 +2,7 @@
 
 # Abstract Class: OperationBase
 
-Defined in: [wasm/lib/detailed/operation\_base.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/operation_base.ts#L8)
+Defined in: [wasm/lib/detailed/operation\_base.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/operation_base.ts#L8)
 
 ## Extended by
 
@@ -28,7 +28,7 @@ Defined in: [wasm/lib/detailed/operation\_base.ts:8](https://gitlab.syncad.com/h
 
 > `abstract` **finalize**(`sink`): `Iterable`\<[`operation`](../interfaces/operation)\>
 
-Defined in: [wasm/lib/detailed/operation\_base.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/operation_base.ts#L9)
+Defined in: [wasm/lib/detailed/operation\_base.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/operation_base.ts#L9)
 
 #### Parameters
 

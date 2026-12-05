@@ -2,7 +2,7 @@
 
 # Interface: INewUpDownEvent
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:49](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L49)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:49](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L49)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:49](https://gitlab.sync
 
 > **apiCallerId**: [`EChainApiType`](../enumerations/EChainApiType)
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:52](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L52)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:52](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L52)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:52](https://gitlab.sync
 
 > **data**: [`THiveEndpointData`](../type-aliases/THiveEndpointData)
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:50](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L50)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:50](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L50)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:50](https://gitlab.sync
 
 > **endpointUrl**: `string`
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:53](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L53)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:53](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L53)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:53](https://gitlab.sync
 
 > **paths**: `string`[]
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:51](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L51)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:51](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L51)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:51](https://gitlab.sync
 
 > **up**: `boolean`
 
-Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L54)
+Defined in: [wasm/lib/detailed/healthchecker/endpoint.ts:54](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/healthchecker/endpoint.ts#L54)

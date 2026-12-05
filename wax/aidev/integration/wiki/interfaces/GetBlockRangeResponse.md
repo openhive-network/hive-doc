@@ -2,7 +2,7 @@
 
 # Interface: GetBlockRangeResponse
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L8)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L8)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:8](https://gi
 
 > **blocks**: [`ApiBlock`](./ApiBlock)[]
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/1dd6126c668cef8ead46cd799681bf79fbb7ebd5/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L9)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_range.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/acc4c5a1c5152c9fc6ea85d5f72aaa296ca737c2/ts/wasm/lib/detailed/api/block_api/get_block_range.ts#L9)
