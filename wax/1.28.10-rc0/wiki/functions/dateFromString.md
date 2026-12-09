@@ -4,7 +4,7 @@
 
 > **dateFromString**(`dateTimeString`): `Date`
 
-Defined in: [wasm/lib/detailed/util/expiration\_parser.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/util/expiration_parser.ts#L3)
+Defined in: [wasm/lib/detailed/util/expiration\_parser.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/util/expiration_parser.ts#L3)
 
 ## Parameters
 

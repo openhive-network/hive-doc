@@ -16,7 +16,7 @@ Authority paths are created while processing Account authority definitions, whic
 </div></section>
 <div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">IAuthorityPathEntry</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#processedentry">processedEntry</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#processedrole">processedRole</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#processingstatus">processingStatus</a><span class="tsd-signature-symbol">:</span> <a href="../types/TAuthorityEntryProcessingStatus.html" class="tsd-signature-type tsd-kind-type-alias">TAuthorityEntryProcessingStatus</a><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#recursiondepth">recursionDepth</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#threshold">threshold</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#visitedentries">visitedEntries</a><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-interface">IAuthorityPathEntry</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#weight">weight</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L72">wasm/lib/detailed/verify_authority_trace_interface.ts:72</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L72">wasm/lib/detailed/verify_authority_trace_interface.ts:72</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -41,35 +41,35 @@ Authority paths are created while processing Account authority definitions, whic
 <div class="tsd-comment tsd-typography"><p>Account name or public key specified at given authority entry definition.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L76">wasm/lib/detailed/verify_authority_trace_interface.ts:76</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L76">wasm/lib/detailed/verify_authority_trace_interface.ts:76</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="processedrole"><span>processed<wbr/>Role</span><a href="#processedrole" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">processedRole</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 <div class="tsd-comment tsd-typography"><p>Role level (posting/active/owner) specific to processed authority entry.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L80">wasm/lib/detailed/verify_authority_trace_interface.ts:80</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L80">wasm/lib/detailed/verify_authority_trace_interface.ts:80</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="processingstatus"><span>processing<wbr/>Status</span><a href="#processingstatus" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">processingStatus</span><span class="tsd-signature-symbol">:</span> <a href="../types/TAuthorityEntryProcessingStatus.html" class="tsd-signature-type tsd-kind-type-alias">TAuthorityEntryProcessingStatus</a></div>
 <div class="tsd-comment tsd-typography"><p>Holds set of gathered information described by <a href="../types/TAuthorityEntryProcessingStatus.html" class="tsd-kind-type-alias">TAuthorityEntryProcessingStatus</a> type specific to given entry.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L98">wasm/lib/detailed/verify_authority_trace_interface.ts:98</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L98">wasm/lib/detailed/verify_authority_trace_interface.ts:98</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="recursiondepth"><span>recursion<wbr/>Depth</span><a href="#recursiondepth" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">recursionDepth</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 <div class="tsd-comment tsd-typography"><p>Current processing nest level (in case of account authority redirection it can be &gt; 1).</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L93">wasm/lib/detailed/verify_authority_trace_interface.ts:93</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L93">wasm/lib/detailed/verify_authority_trace_interface.ts:93</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="threshold"><span>threshold</span><a href="#threshold" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">threshold</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 <div class="tsd-comment tsd-typography"><p>A threashold specific to processed authority role definition.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L84">wasm/lib/detailed/verify_authority_trace_interface.ts:84</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L84">wasm/lib/detailed/verify_authority_trace_interface.ts:84</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="visitedentries"><span>visited<wbr/>Entries</span><a href="#visitedentries" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">visitedEntries</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-interface">IAuthorityPathEntry</a><span class="tsd-signature-symbol">[]</span></div>
@@ -77,14 +77,14 @@ Authority paths are created while processing Account authority definitions, whic
 This structure allows to see all paths entered during authority verification process, i.e. just to simplify debugging or analysis.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L104">wasm/lib/detailed/verify_authority_trace_interface.ts:104</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L104">wasm/lib/detailed/verify_authority_trace_interface.ts:104</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="weight"><span>weight</span><a href="#weight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">weight</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 <div class="tsd-comment tsd-typography"><p>A weight specific to processed (account or key) entry definition.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/openhive-network/wax/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L88">wasm/lib/detailed/verify_authority_trace_interface.ts:88</a></li></ul></aside></section></section></details></div>
+<li>Defined in <a href="https://github.com/openhive-network/wax/blob/28d5b90a5e22cf50c60fae217c9fd022377978b7/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L88">wasm/lib/detailed/verify_authority_trace_interface.ts:88</a></li></ul></aside></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
