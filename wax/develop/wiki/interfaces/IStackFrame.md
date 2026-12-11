@@ -2,7 +2,7 @@
 
 # Interface: IStackFrame
 
-Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/cxx_exception_data.ts#L19)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:19](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/cxx_exception_data.ts#L19)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:19](https://gitlab.syncad
 
 > **context**: [`IStackContext`](./IStackContext)
 
-Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/cxx_exception_data.ts#L20)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:20](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/cxx_exception_data.ts#L20)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:20](https://gitlab.syncad
 
 > **data**: `Record`\<`string`, `any`\>
 
-Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/cxx_exception_data.ts#L22)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:22](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/cxx_exception_data.ts#L22)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:22](https://gitlab.syncad
 
 > **format**: `string`
 
-Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/cxx_exception_data.ts#L21)
+Defined in: [wasm/lib/detailed/cxx\_exception\_data.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/cxx_exception_data.ts#L21)

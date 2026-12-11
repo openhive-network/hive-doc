@@ -2,7 +2,7 @@
 
 # Class: LegacyVoteOperation
 
-Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L11)
+Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L11)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:11
 
 > **new LegacyVoteOperation**(`voteOperation`): `LegacyVoteOperation`
 
-Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L12)
+Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L12)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:12
 
 > `protected` `readonly` **voteOperation**: [`vote`](../interfaces/vote)
 
-Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L13)
+Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L13)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:13
 
 > **finalize**(`_sink`): `Iterable`\<[`operation`](../interfaces/operation)\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L21)
+Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:21](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L21)
 
 **`Internal`**
 
@@ -68,7 +68,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:21
 
 > `static` **for**(`chain`, `voter`, `author`, `permlink`, `weightPercent?`): `Promise`\<`LegacyVoteOperation`\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:25](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L25)
+Defined in: [wasm/lib/detailed/complex\_operations/legacy\_vote\_operation.ts:25](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/legacy_vote_operation.ts#L25)
 
 #### Parameters
 

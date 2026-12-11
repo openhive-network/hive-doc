@@ -2,7 +2,7 @@
 
 # Class: WitnessSetPropertiesOperation
 
-Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:53](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/witness_set_properties.ts#L53)
+Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:53](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/witness_set_properties.ts#L53)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:5
 
 > **new WitnessSetPropertiesOperation**(`data`): `WitnessSetPropertiesOperation`
 
-Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:61](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/witness_set_properties.ts#L61)
+Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:61](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/witness_set_properties.ts#L61)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:6
 
 > **finalize**(`sink`): `Iterable`\<[`operation`](../interfaces/operation)\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:89](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/complex_operations/witness_set_properties.ts#L89)
+Defined in: [wasm/lib/detailed/complex\_operations/witness\_set\_properties.ts:89](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/witness_set_properties.ts#L89)
 
 **`Internal`**
 

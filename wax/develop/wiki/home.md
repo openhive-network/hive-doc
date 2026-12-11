@@ -341,7 +341,7 @@ console.info(result); // URL response from "https://api.syncad.com/hafah-api/tra
 
 See official API documentation at [official WIKI](https://doc.openhive.network/wax/) where you can choose a version and next wiki documentation to browse.
 
-See latest, not yet released API documentation at [project WIKI](https://gitlab.syncad.com/hive/wax/-/wikis/home)
+See latest, not yet released API documentation at [project WIKI](https://wax-cb93b7.pages.syncad.com/)
 
 ## 🛠️ Development and Testing
 

@@ -2,7 +2,7 @@
 
 # Interface: ISingleJitterData
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/util/request_helper.ts#L3)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/util/request_helper.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:3](https://gitlab.syncad.
 
 > **loaded**: `number`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/util/request_helper.ts#L4)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/util/request_helper.ts#L4)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/util/request\_helper.ts:4](https://gitlab.syncad.
 
 > **timestamp**: `number`
 
-Defined in: [wasm/lib/detailed/util/request\_helper.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/util/request_helper.ts#L5)
+Defined in: [wasm/lib/detailed/util/request\_helper.ts:5](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/util/request_helper.ts#L5)
