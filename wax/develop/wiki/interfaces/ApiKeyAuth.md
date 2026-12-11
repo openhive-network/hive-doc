@@ -2,7 +2,7 @@
 
 # Interface: ApiKeyAuth
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/account.ts#L9)
+Defined in: [wasm/lib/detailed/api/types/account.ts:9](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/api/types/account.ts#L9)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:9](https://gitlab.syncad.com
 
 > **0**: `string`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/account.ts#L10)
+Defined in: [wasm/lib/detailed/api/types/account.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/api/types/account.ts#L10)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [wasm/lib/detailed/api/types/account.ts:10](https://gitlab.syncad.co
 
 > **1**: `number`
 
-Defined in: [wasm/lib/detailed/api/types/account.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/account.ts#L11)
+Defined in: [wasm/lib/detailed/api/types/account.ts:11](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/api/types/account.ts#L11)

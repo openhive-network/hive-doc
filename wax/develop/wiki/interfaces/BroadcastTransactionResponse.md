@@ -2,4 +2,4 @@
 
 # Interface: BroadcastTransactionResponse
 
-Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L8)
+Defined in: [wasm/lib/detailed/api/network\_broadcast\_api/broadcast\_transaction.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/api/network_broadcast_api/broadcast_transaction.ts#L8)

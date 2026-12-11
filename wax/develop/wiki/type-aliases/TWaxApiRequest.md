@@ -4,7 +4,7 @@
 
 > **TWaxApiRequest**\<`TReq`, `TRes`\> = `object`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1145](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/interfaces.ts#L1145)
+Defined in: [wasm/lib/detailed/interfaces.ts:1145](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/interfaces.ts#L1145)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:1145](https://gitlab.syncad.com/hiv
 
 > `readonly` `optional` **method?**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1149](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/interfaces.ts#L1149)
+Defined in: [wasm/lib/detailed/interfaces.ts:1149](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/interfaces.ts#L1149)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:1149](https://gitlab.syncad.com/hiv
 
 > `readonly` **params**: `TReq`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1146](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/interfaces.ts#L1146)
+Defined in: [wasm/lib/detailed/interfaces.ts:1146](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/interfaces.ts#L1146)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:1146](https://gitlab.syncad.com/hiv
 
 > `readonly` `optional` **responseArray?**: `boolean`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1148](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/interfaces.ts#L1148)
+Defined in: [wasm/lib/detailed/interfaces.ts:1148](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/interfaces.ts#L1148)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [wasm/lib/detailed/interfaces.ts:1148](https://gitlab.syncad.com/hiv
 
 > `readonly` **result**: `TRes`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1147](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/interfaces.ts#L1147)
+Defined in: [wasm/lib/detailed/interfaces.ts:1147](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/interfaces.ts#L1147)
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [wasm/lib/detailed/interfaces.ts:1147](https://gitlab.syncad.com/hiv
 
 > `readonly` `optional` **urlPath?**: `string`
 
-Defined in: [wasm/lib/detailed/interfaces.ts:1150](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/interfaces.ts#L1150)
+Defined in: [wasm/lib/detailed/interfaces.ts:1150](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/interfaces.ts#L1150)

@@ -4,4 +4,4 @@
 
 > **LegacyApiOperation** = \[`string`, `Record`\<`string`, `any`\>\] \| \[`number`, `Record`\<`string`, `any`\>\]
 
-Defined in: [wasm/lib/detailed/api/types/transaction.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/62753772d117bc2750c3fdd9b0a898c371b91293/ts/wasm/lib/detailed/api/types/transaction.ts#L8)
+Defined in: [wasm/lib/detailed/api/types/transaction.ts:8](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/api/types/transaction.ts#L8)
