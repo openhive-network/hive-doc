@@ -4,7 +4,7 @@
 
 > **objectToQueryString**(`params`): `string`
 
-Defined in: [wasm/lib/detailed/util/query\_string.ts:1](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/util/query_string.ts#L1)
+Defined in: [wasm/lib/detailed/util/query\_string.ts:1](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/util/query_string.ts#L1)
 
 ## Parameters
 

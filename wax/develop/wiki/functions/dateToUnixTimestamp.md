@@ -4,7 +4,7 @@
 
 > **dateToUnixTimestamp**(`dateTimeString`): `number`
 
-Defined in: [wasm/lib/detailed/util/expiration\_parser.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/fcf27230aa851cf1378d9062abebdfecc666a7b2/ts/wasm/lib/detailed/util/expiration_parser.ts#L10)
+Defined in: [wasm/lib/detailed/util/expiration\_parser.ts:10](https://gitlab.syncad.com/hive/wax/-/blob/add434236078ace0b2c56da34d30e95d75dafbf7/ts/wasm/lib/detailed/util/expiration_parser.ts#L10)
 
 ## Parameters
 
