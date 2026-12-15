@@ -1,0 +1,13 @@
+[@hiveio/wax](../globals) / GetBlockRequest
+
+# Interface: GetBlockRequest
+
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/bf6dc53fab03ff865296ce1f88bf4d34001f0811/ts/wasm/lib/detailed/api/block_api/get_block.ts#L3)
+
+## Properties
+
+### block\_num
+
+> **block\_num**: `number`
+
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/bf6dc53fab03ff865296ce1f88bf4d34001f0811/ts/wasm/lib/detailed/api/block_api/get_block.ts#L4)
