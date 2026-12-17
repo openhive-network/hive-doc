@@ -1,0 +1,23 @@
+[@hiveio/wax](../globals) / TWaxRestExtended
+
+# Type Alias: TWaxRestExtended\<YourRestApi, PreviousCHain\>
+
+> **TWaxRestExtended**\<`YourRestApi`, `PreviousCHain`\> = `PreviousCHain` & `object`
+
+Defined in: [wasm/lib/detailed/interfaces.ts:1241](https://gitlab.syncad.com/hive/wax/-/blob/6ec4f0b3cbd5134a0f6174a1a61bf17240235c31/ts/wasm/lib/detailed/interfaces.ts#L1241)
+
+## Type Parameters
+
+### YourRestApi
+
+`YourRestApi`
+
+### PreviousCHain
+
+`PreviousCHain` *extends* [`IHiveChainInterface`](../interfaces/IHiveChainInterface) = [`IHiveChainInterface`](../interfaces/IHiveChainInterface)
+
+## Type Declaration
+
+### restApi
+
+> `readonly` **restApi**: [`TDefaultRestApi`](./TDefaultRestApi) & [`YourApiData`](./YourApiData)\<`YourRestApi`\>
