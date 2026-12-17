@@ -1,0 +1,19 @@
+[@hiveio/workerbee](../globals) / IImpactedAccountProviderData
+
+# Interface: IImpactedAccountProviderData\<TAccounts\>
+
+Defined in: [src/chain-observers/providers/impacted-account-provider.ts:13](https://gitlab.syncad.com/hive/workerbee/-/blob/0c4015a69667a6f0788f36b1a0256f58f91e06c5/src/chain-observers/providers/impacted-account-provider.ts#L13)
+
+## Type Parameters
+
+### TAccounts
+
+`TAccounts` *extends* `TAccountName`[]
+
+## Properties
+
+### impactedAccounts
+
+> **impactedAccounts**: `Partial`\<[`TImpactedAccountProvided`](../type-aliases/TImpactedAccountProvided)\<`TAccounts`\>\>
+
+Defined in: [src/chain-observers/providers/impacted-account-provider.ts:14](https://gitlab.syncad.com/hive/workerbee/-/blob/0c4015a69667a6f0788f36b1a0256f58f91e06c5/src/chain-observers/providers/impacted-account-provider.ts#L14)
