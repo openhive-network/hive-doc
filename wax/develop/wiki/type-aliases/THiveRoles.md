@@ -4,7 +4,7 @@
 
 > **THiveRoles** = `object`
 
-Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L13)
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:13](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L13)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive
 
 > **active**: [`HiveRoleAuthorityDefinition`](../interfaces/HiveRoleAuthorityDefinition)\<`"active"`\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:14](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L14)
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:14](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L14)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive
 
 > **memo**: [`HiveRoleMemoKeyDefinition`](../interfaces/HiveRoleMemoKeyDefinition)
 
-Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L17)
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:17](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L17)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive
 
 > **owner**: [`HiveRoleAuthorityDefinition`](../interfaces/HiveRoleAuthorityDefinition)\<`"owner"`\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:15](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L15)
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:15](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L15)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive
 
 > **posting**: [`HiveRoleAuthorityDefinition`](../interfaces/HiveRoleAuthorityDefinition)\<`"posting"`\>
 
-Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L16)
+Defined in: [wasm/lib/detailed/complex\_operations/role\_classes/categories/hive\_authority/index.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/role_classes/categories/hive_authority/index.ts#L16)

@@ -2,7 +2,7 @@
 
 # Interface: IRecurrentTransferRemovalOperationData
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:56](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L56)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:56](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L56)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:56](ht
 
 > **from**: `string`
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L12)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:12](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L12)
 
 Account to transfer asset from.
 
@@ -28,7 +28,7 @@ Account to transfer asset from.
 
 > `optional` **pairId?**: `number`
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:24](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L24)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:24](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L24)
 
 Since HF 28, if user has more than one recurrent transfer to the same receiver
 or if user creates the recurrent transfer using pairId, user has to specify the pairId
@@ -50,7 +50,7 @@ in order to update or remove the defined recurrent transfer.
 
 > **to**: `string`
 
-Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L16)
+Defined in: [wasm/lib/detailed/complex\_operations/recurrent\_transfer.ts:16](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/complex_operations/recurrent_transfer.ts#L16)
 
 Account to transfer asset to. Cannot set a transfer to yourself.
 

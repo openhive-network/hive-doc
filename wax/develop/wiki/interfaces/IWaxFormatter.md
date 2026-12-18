@@ -2,7 +2,7 @@
 
 # Interface: IWaxFormatter
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:119](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/formatters/types.ts#L119)
+Defined in: [wasm/lib/detailed/formatters/types.ts:119](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/formatters/types.ts#L119)
 
 Classes implementing this interface denote that they are ready to handle tagged templates
 
@@ -16,7 +16,7 @@ Classes implementing this interface denote that they are ready to handle tagged 
 
 > `readonly` **options**: [`DeepReadonly`](../type-aliases/DeepReadonly)\<[`IWaxFormatterOptions`](./IWaxFormatterOptions)\>
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:152](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/formatters/types.ts#L152)
+Defined in: [wasm/lib/detailed/formatters/types.ts:152](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/formatters/types.ts#L152)
 
 Options for the formatter
 
@@ -26,7 +26,7 @@ Options for the formatter
 
 > **format**\<`I`, `R`\>(`data`): `R`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:147](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/formatters/types.ts#L147)
+Defined in: [wasm/lib/detailed/formatters/types.ts:147](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/formatters/types.ts#L147)
 
 Formats given data based on formatter options
 
@@ -68,7 +68,7 @@ formatter.format(naiObject);
 
 > **waxify**(`strings`, ...`args`): `string`
 
-Defined in: [wasm/lib/detailed/formatters/types.ts:133](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/formatters/types.ts#L133)
+Defined in: [wasm/lib/detailed/formatters/types.ts:133](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/formatters/types.ts#L133)
 
 Formats given text based on arguments structure
 

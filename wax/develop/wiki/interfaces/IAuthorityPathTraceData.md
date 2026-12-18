@@ -2,7 +2,7 @@
 
 # Interface: IAuthorityPathTraceData
 
-Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:122](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L122)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:122](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L122)
 
 Holds data produced during authority verification process.
 
@@ -12,7 +12,7 @@ Holds data produced during authority verification process.
 
 > **finalAuthorityPath**: [`IAuthorityPathEntry`](./IAuthorityPathEntry)
 
-Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:134](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L134)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:134](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L134)
 
 Stores data specific to the authority path chosen:
 - if verification process has been satisfied, it contains successfull path
@@ -24,7 +24,7 @@ Stores data specific to the authority path chosen:
 
 > **matchingSignatures**: [`IAuthorityTraceSignatureInfo`](./IAuthorityTraceSignatureInfo)[]
 
-Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:127](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L127)
+Defined in: [wasm/lib/detailed/verify\_authority\_trace\_interface.ts:127](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/verify_authority_trace_interface.ts#L127)
 
 Optionally filled when procesed authority path matched to the signatures and its decoded public key.
 Can be empty when no matching signature has been found.

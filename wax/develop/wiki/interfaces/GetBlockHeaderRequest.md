@@ -2,7 +2,7 @@
 
 # Interface: GetBlockHeaderRequest
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_header.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/api/block_api/get_block_header.ts#L3)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_header.ts:3](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/api/block_api/get_block_header.ts#L3)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_header.ts:3](https://g
 
 > **block\_num**: `number`
 
-Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_header.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/5b6f70d8ceefb09007c27e513c5d68f8d3592df9/ts/wasm/lib/detailed/api/block_api/get_block_header.ts#L4)
+Defined in: [wasm/lib/detailed/api/block\_api/get\_block\_header.ts:4](https://gitlab.syncad.com/hive/wax/-/blob/495576ce88de905f27de734e9f18fae514d508eb/ts/wasm/lib/detailed/api/block_api/get_block_header.ts#L4)
